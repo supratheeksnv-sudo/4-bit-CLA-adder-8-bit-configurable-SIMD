@@ -1,0 +1,31 @@
+.subckt sum_cell_extracted u p pb s vdd gnd
+M1000 s p u Gnd CMOSN w=6 l=2
++  ad=46 pd=28 as=30 ps=22
+M1001 a_19_10# u s Gnd CMOSN w=8 l=2
++  ad=48 pd=28 as=0 ps=0
+M1002 a_11_54# p vdd vdd CMOSP w=19 l=2
++  ad=114 pd=50 as=95 ps=48
+M1003 s u a_11_54# vdd CMOSP w=19 l=2
++  ad=101 pd=50 as=0 ps=0
+M1004 u pb s vdd CMOSP w=6 l=2
++  ad=30 pd=22 as=0 ps=0
+M1005 gnd pb a_19_10# Gnd CMOSN w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+C0 gnd pb 0.05fF
+C1 u pb 0.27fF
+C2 vdd pb 0.19fF
+C3 gnd u 0.04fF
+C4 vdd u 0.32fF
+C5 pb s 0.12fF
+C6 p u 0.27fF
+C7 vdd p 0.28fF
+C8 gnd s 0.04fF
+C9 u s 0.77fF
+C10 vdd s 0.14fF
+C11 gnd Gnd 0.17fF
+C12 s Gnd 0.19fF
+C13 pb Gnd 0.26fF
+C14 u Gnd 0.31fF
+C15 p Gnd 0.17fF
+C16 vdd Gnd 2.17fF
+.ends sum_cell_extracted

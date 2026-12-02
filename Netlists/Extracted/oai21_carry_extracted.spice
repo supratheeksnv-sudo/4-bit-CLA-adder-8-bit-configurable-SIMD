@@ -1,0 +1,36 @@
+.subckt oai21_carry_extracted a1 a2 b y vdd gnd
+M1000 y b vdd vdd CMOSP w=9 l=2
++  ad=135 pd=74 as=99 ps=48
+M1001 y a1 a_4_10# Gnd CMOSN w=11 l=2
++  ad=66 pd=34 as=121 ps=66
+M1002 a_4_10# a2 y Gnd CMOSN w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1003 a_11_69# a1 y vdd CMOSP w=18 l=2
++  ad=108 pd=48 as=0 ps=0
+M1004 vdd a2 a_11_69# vdd CMOSP w=18 l=2
++  ad=0 pd=0 as=0 ps=0
+M1005 gnd b a_4_10# Gnd CMOSN w=11 l=2
++  ad=55 pd=32 as=0 ps=0
+C0 y a2 0.20fF
+C1 y a1 0.08fF
+C2 b a_4_10# 0.06fF
+C3 b vdd 0.36fF
+C4 a1 a2 0.22fF
+C5 b y 0.33fF
+C6 y a_4_10# 0.58fF
+C7 y vdd 0.61fF
+C8 gnd a_4_10# 0.20fF
+C9 b a2 0.22fF
+C10 a_4_10# a2 0.01fF
+C11 a1 a_4_10# 0.06fF
+C12 y gnd 0.04fF
+C13 vdd a2 0.31fF
+C14 a1 vdd 0.31fF
+C15 gnd Gnd 0.18fF
+C16 a_4_10# Gnd 0.21fF
+C17 y Gnd 0.11fF
+C18 b Gnd 0.15fF
+C19 a2 Gnd 0.14fF
+C20 a1 Gnd 0.15fF
+C21 vdd Gnd 3.08fF
+.ends oai21_carry_extracted

@@ -1,0 +1,88 @@
+.subckt oaic4_extracted g3 t3 g2 t2 g1 t1 c y vdd gnd
+M1000 y g3 vdd vdd CMOSP w=6 l=2
++  ad=275 pd=106 as=116 ps=56
+M1001 y g1 a_43_94# vdd CMOSP w=16 l=2
++  ad=0 pd=0 as=412 ps=126
+M1002 a_43_94# t1 a_67_94# vdd CMOSP w=22 l=2
++  ad=0 pd=0 as=132 ps=56
+M1003 a_59_10# t1 y Gnd CMOSN w=9 l=2
++  ad=99 pd=58 as=109 ps=72
+M1004 a_35_10# g2 a_11_10# Gnd CMOSN w=9 l=2
++  ad=97 pd=58 as=94 ps=58
+M1005 a_4_94# g2 y vdd CMOSP w=11 l=2
++  ad=231 pd=110 as=0 ps=0
+M1006 vdd t3 a_4_94# vdd CMOSP w=22 l=2
++  ad=0 pd=0 as=0 ps=0
+M1007 a_11_10# t3 y Gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1008 a_59_10# g1 a_35_10# Gnd CMOSN w=9 l=2
++  ad=0 pd=0 as=0 ps=0
+M1009 gnd g3 a_11_10# Gnd CMOSN w=9 l=2
++  ad=45 pd=28 as=0 ps=0
+M1010 a_43_94# t2 a_4_94# vdd CMOSP w=22 l=2
++  ad=0 pd=0 as=0 ps=0
+M1011 y t2 a_35_10# Gnd CMOSN w=7 l=2
++  ad=0 pd=0 as=0 ps=0
+M1012 a_67_94# c y vdd CMOSP w=22 l=2
++  ad=0 pd=0 as=0 ps=0
+M1013 y c a_59_10# Gnd CMOSN w=9 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 t3 a_4_94# 0.06fF
+C1 a_59_10# t1 0.01fF
+C2 c vdd 0.46fF
+C3 c y 0.20fF
+C4 y vdd 1.00fF
+C5 t2 g2 0.33fF
+C6 a_4_94# vdd 0.69fF
+C7 a_4_94# y 0.10fF
+C8 y a_35_10# 0.49fF
+C9 t3 g3 0.33fF
+C10 gnd y 0.12fF
+C11 a_43_94# c 0.01fF
+C12 a_43_94# vdd 0.55fF
+C13 gnd a_35_10# 0.08fF
+C14 a_43_94# y 0.20fF
+C15 vdd t2 0.46fF
+C16 y t2 0.20fF
+C17 c t1 0.33fF
+C18 vdd t1 0.46fF
+C19 a_43_94# a_4_94# 0.34fF
+C20 y t1 0.33fF
+C21 g3 vdd 0.55fF
+C22 a_4_94# t2 0.06fF
+C23 t2 a_35_10# 0.06fF
+C24 g3 y 0.08fF
+C25 a_11_10# y 0.16fF
+C26 g1 c 0.33fF
+C27 g1 vdd 0.49fF
+C28 g1 y 0.20fF
+C29 g3 a_4_94# 0.01fF
+C30 a_11_10# a_35_10# 0.16fF
+C31 c a_59_10# 0.06fF
+C32 y a_59_10# 0.77fF
+C33 g1 a_35_10# 0.06fF
+C34 a_35_10# a_59_10# 0.20fF
+C35 a_11_10# gnd 0.31fF
+C36 a_43_94# t1 0.01fF
+C37 gnd a_59_10# 0.08fF
+C38 vdd g2 0.52fF
+C39 g1 a_43_94# 0.01fF
+C40 t3 vdd 0.46fF
+C41 y g2 0.20fF
+C42 t3 y 0.13fF
+C43 g3 a_11_10# 0.06fF
+C44 a_4_94# g2 0.01fF
+C45 a_59_10# Gnd 0.29fF
+C46 a_35_10# Gnd 0.23fF
+C47 gnd Gnd 0.36fF
+C48 a_11_10# Gnd 0.10fF
+C49 y Gnd 0.25fF
+C50 t1 Gnd 0.15fF
+C51 c Gnd 0.15fF
+C52 g1 Gnd 0.15fF
+C53 t2 Gnd 0.16fF
+C54 g2 Gnd 0.15fF
+C55 g3 Gnd 0.15fF
+C56 t3 Gnd 0.18fF
+C57 vdd Gnd 8.84fF
+.ends oaic4_extracted

@@ -1,0 +1,178 @@
+Warning: can't find the initialization file spinit.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * supratheek-2025102064 : true post-layout worst case (exhaustive search of all 4608 single-input transitions): a=1111 b=0000 c0=0, b1 0->1 at 1 ns and back at 3 ns. sweep result 500.0 ps (b1 rising -> s1)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a0_s                                       1.8
+a0_m                               6.12276e-09
+a0                                         1.8
+b0_s                                         0
+b0_m                                       1.8
+b0                                 5.70606e-09
+a1_s                                       1.8
+a1_m                               6.12276e-09
+a1                                         1.8
+b1_s                                         0
+b1_m                                       1.8
+b1                                 5.70606e-09
+a2_s                                       1.8
+a2_m                               6.12276e-09
+a2                                         1.8
+b2_s                                         0
+b2_m                                       1.8
+b2                                 5.70606e-09
+a3_s                                       1.8
+a3_m                               6.12276e-09
+a3                                         1.8
+b3_s                                         0
+b3_m                                       1.8
+b3                                 5.70606e-09
+ci_s                                         0
+ci_m                                       1.8
+c0                                 1.01395e-08
+s0                                         1.8
+xcla.pb0                           2.50719e-08
+xcla.p0                                    1.8
+s1                                         1.8
+xcla.p1                                    1.8
+xcla.c1b                                   1.8
+xcla.pb1                           2.50719e-08
+s2                                         1.8
+xcla.pb2                           2.50719e-08
+xcla.c2                            3.79588e-08
+xcla.p2                                    1.8
+s3                                         1.8
+xcla.pb3                           2.14671e-08
+xcla.c3                            6.65309e-08
+xcla.p3                                    1.8
+xcla.l_s0/y                        7.78692e-09
+xcla.l_s1/y                        7.78693e-09
+xcla.l_s2/y                        7.78692e-09
+xcla.l_s3/y                        7.78692e-09
+xcla.l_cout/y                              1.8
+cout                               9.17787e-08
+xcla.tb1                           9.47279e-09
+xcla.tb2                           9.47279e-09
+xcla.gb1                                   1.8
+xcla.gb2                                   1.8
+xcla.gb3                                   1.8
+xcla.tb3                           9.47279e-09
+xcla.pg/tb0                        9.47279e-09
+xcla.pg/gb0                                1.8
+s0_ff                              7.11606e-09
+s1_ff                              7.11607e-09
+s2_ff                              7.11606e-09
+s3_ff                              7.11606e-09
+cout_ff                                    1.8
+vci#branch                                   0
+vb3#branch                                   0
+va3#branch                                   0
+vb2#branch                                   0
+va2#branch                                   0
+vb1#branch                                   0
+va1#branch                                   0
+vb0#branch                                   0
+va0#branch                                   0
+vdd#branch                        -1.02989e-09
+
+ Reference value :  5.42280e-10 Reference value :  1.16450e-09 Reference value :  1.64650e-09 Reference value :  2.29950e-09 Reference value :  2.84550e-09 Reference value :  3.37750e-09 Reference value :  3.91150e-09 Reference value :  4.62850e-09
+No. of Data Rows : 5020
+t_s1_hl             =  5.01290e-10 targ=  1.60370e-09 trig=  1.10241e-09
+t_s1_lh             =  4.26842e-10 targ=  3.53239e-09 trig=  3.10555e-09
+t_s2_hl             =  4.60836e-10 targ=  1.56324e-09 trig=  1.10241e-09
+t_s2_lh             =  4.27991e-10 targ=  3.53354e-09 trig=  3.10555e-09
+t_s3_hl             =  4.60001e-10 targ=  1.56241e-09 trig=  1.10241e-09
+t_s3_lh             =  4.69472e-10 targ=  3.57502e-09 trig=  3.10555e-09
+t_cout_lh           =  4.22326e-10 targ=  1.52473e-09 trig=  1.10241e-09
+
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+t_cout_hl           =  4.30902e-10 targ=  3.53645e-09 trig=  3.10555e-09
+tpd_worst = 5.012903e-10
+
+The file "../plots/ngspice_svg/q9-worst-b1-post.svg" has the Scalable Vector Graphics format.
+Note: Simulation executed from .control section 

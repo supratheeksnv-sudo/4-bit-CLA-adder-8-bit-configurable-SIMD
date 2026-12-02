@@ -1,0 +1,49 @@
+.subckt majority_mirror_extracted a b c y vdd gnd
+M1000 y c a_4_78# vdd CMOSP w=32 l=2
++  ad=192 pd=76 as=352 ps=150
+M1001 a_35_10# a y Gnd CMOSN w=20 l=2
++  ad=80 pd=48 as=120 ps=52
+M1002 gnd b a_35_10# Gnd CMOSN w=20 l=2
++  ad=220 pd=102 as=0 ps=0
+M1003 gnd a a_4_10# Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=220 ps=102
+M1004 a_4_10# b gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1005 a_35_78# a y vdd CMOSP w=32 l=2
++  ad=128 pd=72 as=0 ps=0
+M1006 vdd b a_35_78# vdd CMOSP w=32 l=2
++  ad=352 pd=150 as=0 ps=0
+M1007 vdd a a_4_78# vdd CMOSP w=32 l=2
++  ad=0 pd=0 as=0 ps=0
+M1008 a_4_78# b vdd vdd CMOSP w=32 l=2
++  ad=0 pd=0 as=0 ps=0
+M1009 y c a_4_10# Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 y a_4_10# 0.28fF
+C1 a_4_10# gnd 0.54fF
+C2 a a_4_10# 0.13fF
+C3 b y 0.26fF
+C4 a b 0.66fF
+C5 y gnd 0.08fF
+C6 a y 0.20fF
+C7 a_4_78# b 0.06fF
+C8 vdd b 0.82fF
+C9 a_4_78# y 0.40fF
+C10 a_4_78# a 0.06fF
+C11 vdd y 0.31fF
+C12 a vdd 0.80fF
+C13 c b 0.30fF
+C14 a_4_78# vdd 0.89fF
+C15 c y 0.01fF
+C16 a c 0.22fF
+C17 vdd c 0.37fF
+C18 b a_4_10# 0.06fF
+C19 gnd Gnd 0.19fF
+C20 a_4_10# Gnd 0.10fF
+C21 y Gnd 0.09fF
+C22 a_4_78# Gnd 0.00fF
+C23 c Gnd 0.09fF
+C24 b Gnd 0.18fF
+C25 a Gnd 0.19fF
+C26 vdd Gnd 5.52fF
+.ends majority_mirror_extracted

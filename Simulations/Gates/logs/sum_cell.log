@@ -1,0 +1,46 @@
+Warning: can't find the initialization file spinit.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * supratheek-2025102064 gate summux: pre-layout vs post-layout
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+u_s                                          0
+u_m                                        1.8
+u                                  1.76498e-08
+p_s                                          0
+p_m                                        1.8
+p                                  6.49778e-09
+pb                                         1.8
+ypre                                       1.8
+xpre.xp                                    1.8
+xpre.xn                            9.11628e-09
+ypost                                      1.8
+lpre                               7.11606e-09
+lpost                              7.11606e-09
+vp#branch                                    0
+vu#branch                                    0
+vdd#branch                        -1.55904e-10
+
+
+No. of Data Rows : 4657
+Note: Simulation executed from .control section 

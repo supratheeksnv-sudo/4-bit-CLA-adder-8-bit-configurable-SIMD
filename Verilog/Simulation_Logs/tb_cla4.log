@@ -1,0 +1,4 @@
+TEST1 exhaustive 512 vectors: CLA errors = 0
+TEST2 registered system, 219 checked vectors: errors = 0
+ALL TESTS PASSED
+../../Testbenches/tb_cla4.v:66: $finish called at 954000 (1ps)

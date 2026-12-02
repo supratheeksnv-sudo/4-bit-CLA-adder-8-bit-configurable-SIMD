@@ -1,0 +1,7 @@
+MANUAL CLA4 : A=f B=0 Cin=1 -> Cout=1 S=0
+MANUAL SIMD8: A=0f B=00 Cin=1 SIMD=0 -> Cout=0 C4=1 S=10
+MODE 1 (ROM)  : CLA4 ERR=0 (500 independent checks, 0 bad) | SIMD8 ERR=0 (500 checks, 0 bad)
+MODE 2 (sweep): CLA4 ERR=0 (1200 checks >= 512 = all inputs, 0 bad)
+MODE 2 (sweep): SIMD8 ERR=0 (271200 checks >= 262144 = all inputs, 0 bad)
+FPGA TOPS: ALL CHECKS PASSED
+../../4_fpga/sim_check/tb_fpga_tops.v:57: $finish called at 10871595000 (1ps)

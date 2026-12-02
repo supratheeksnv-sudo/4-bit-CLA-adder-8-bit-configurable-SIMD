@@ -1,0 +1,262 @@
+Warning: can't find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * supratheek-2025102064 : q11 average power over 10 cycles of random inputs at the handout f_max = 1/(tpd,max+tsetup+thold) = 2.156 ghz, schematic
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdrv                                       1.8
+xsys.clk_b                                 1.8
+clk_in                                       0
+clk                                6.69573e-09
+xsys.xffa0.n1                              1.8
+ina0                               6.63307e-09
+xsys.xffa0.x                               1.8
+xsys.xffa0.y                               1.8
+xsys.xffa0.n2                          1.41678
+xsys.xffa0.qb                         0.714939
+xsys.xffa0.n3                      3.79767e-09
+a0                                     1.61384
+xsys.xffb0.n1                              1.8
+inb0                               6.63307e-09
+xsys.xffb0.x                               1.8
+xsys.xffb0.y                               1.8
+xsys.xffb0.n2                          1.41678
+xsys.xffb0.qb                         0.714939
+xsys.xffb0.n3                      3.79767e-09
+b0                                     1.61384
+xsys.xffa1.n1                         0.427969
+ina1                                       1.8
+xsys.xffa1.x                       2.74097e-08
+xsys.xffa1.y                               1.8
+xsys.xffa1.n2                        0.0382783
+xsys.xffa1.qb                         0.714938
+xsys.xffa1.n3                      3.79767e-09
+a1                                     1.61385
+xsys.xffb1.n1                              1.8
+inb1                               6.63307e-09
+xsys.xffb1.x                               1.8
+xsys.xffb1.y                               1.8
+xsys.xffb1.n2                          1.41678
+xsys.xffb1.qb                         0.714939
+xsys.xffb1.n3                      3.79767e-09
+b1                                     1.61384
+xsys.xffa2.n1                              1.8
+ina2                               6.63307e-09
+xsys.xffa2.x                               1.8
+xsys.xffa2.y                               1.8
+xsys.xffa2.n2                          1.41678
+xsys.xffa2.qb                         0.714939
+xsys.xffa2.n3                      3.79767e-09
+a2                                     1.61384
+xsys.xffb2.n1                         0.427969
+inb2                                       1.8
+xsys.xffb2.x                       2.74097e-08
+xsys.xffb2.y                               1.8
+xsys.xffb2.n2                        0.0382783
+xsys.xffb2.qb                         0.714938
+xsys.xffb2.n3                      3.79767e-09
+b2                                     1.61385
+xsys.xffa3.n1                         0.427969
+ina3                                       1.8
+xsys.xffa3.x                       2.74097e-08
+xsys.xffa3.y                               1.8
+xsys.xffa3.n2                        0.0382783
+xsys.xffa3.qb                         0.714938
+xsys.xffa3.n3                      3.79767e-09
+a3                                     1.61385
+xsys.xffb3.n1                              1.8
+inb3                               6.63307e-09
+xsys.xffb3.x                               1.8
+xsys.xffb3.y                               1.8
+xsys.xffb3.n2                          1.41678
+xsys.xffb3.qb                         0.714939
+xsys.xffb3.n3                      3.79767e-09
+b3                                     1.61384
+xsys.xffc0.n1                         0.427969
+inc0                                       1.8
+xsys.xffc0.x                       2.74097e-08
+xsys.xffc0.y                               1.8
+xsys.xffc0.n2                        0.0382783
+xsys.xffc0.qb                         0.714938
+xsys.xffc0.n3                      3.79767e-09
+c0                                     1.61385
+xsys.gb0                           2.12187e-06
+xsys.xgb0.x1                       1.06093e-06
+xsys.xtb0.x1                            1.7549
+xsys.tb0                            1.4278e-07
+xsys.p0                            2.41654e-06
+xsys.xp0.x1                        1.20827e-06
+xsys.xp0.x2                                1.8
+xsys.pb0                                   1.8
+xsys.xpb0.x1                               1.8
+xsys.xpb0.x2                           1.27977
+xsys.gb1                           2.12181e-06
+xsys.xgb1.x1                        1.0609e-06
+xsys.xtb1.x1                            1.7549
+xsys.tb1                           1.42774e-07
+xsys.p1                            2.41647e-06
+xsys.xp1.x1                        1.20824e-06
+xsys.xp1.x2                                1.8
+xsys.pb1                                   1.8
+xsys.xpb1.x1                               1.8
+xsys.xpb1.x2                           1.27977
+xsys.gb2                           2.12181e-06
+xsys.xgb2.x1                       1.06091e-06
+xsys.xtb2.x1                            1.7549
+xsys.tb2                           1.42778e-07
+xsys.p2                            2.41647e-06
+xsys.xp2.x1                        1.20824e-06
+xsys.xp2.x2                                1.8
+xsys.pb2                                   1.8
+xsys.xpb2.x1                               1.8
+xsys.xpb2.x2                           1.27977
+xsys.gb3                           2.12181e-06
+xsys.xgb3.x1                       1.06091e-06
+xsys.xtb3.x1                            1.7549
+xsys.tb3                           1.42774e-07
+xsys.p3                            2.41648e-06
+xsys.xp3.x1                        1.20824e-06
+xsys.xp3.x2                                1.8
+xsys.pb3                                   1.8
+xsys.xpb3.x1                               1.8
+xsys.xpb3.x2                           1.27977
+xsys.c1b                           3.07091e-07
+xsys.xc1_0.xa                      1.53545e-07
+xsys.xc1_0.xb                      1.02364e-07
+xsys.xc1_0.ya                          1.75474
+xsys.xc1_0.yb                           1.7695
+xsys.xc1_1.xa                      1.53545e-07
+xsys.xc1_1.xb                      1.02364e-07
+xsys.xc1_1.ya                          1.75474
+xsys.xc1_1.yb                           1.7695
+xsys.c2                                    1.8
+xsys.xc2.x1                                1.8
+xsys.xc2.x2                          0.0541658
+xsys.c3                                    1.8
+xsys.xc3_0.x1                        0.0375099
+xsys.xc3_0.x2                        0.0869668
+xsys.xc3_0.x4                              1.8
+xsys.xc3_0.x5                              1.8
+xsys.xc3_1.x1                        0.0338878
+xsys.xc3_1.x2                        0.0857969
+xsys.xc3_1.x4                              1.8
+xsys.xc3_1.x5                              1.8
+cout                                       1.8
+xsys.xc4.na                          0.0393728
+xsys.xc4.nb                          0.0739099
+xsys.xc4.nc                           0.105027
+xsys.xc4.pa                                1.8
+xsys.xc4.pb                                1.8
+xsys.xc4.pc                                1.8
+s0                                     1.61385
+xsys.xs0.xp                            1.67055
+xsys.xs0.xn                            1.26302
+s1                                         1.8
+xsys.xs1.xp                                1.8
+xsys.xs1.xn                        9.11635e-09
+s2                                         1.8
+xsys.xs2.xp                                1.8
+xsys.xs2.xn                             1.4158
+s3                                         1.8
+xsys.xs3.xp                                1.8
+xsys.xs3.xn                            1.41448
+xsys.l_s0_o                        6.11811e-07
+xsys.l_s1_o                        5.70913e-09
+xsys.l_s2_o                        5.70913e-09
+xsys.l_s3_o                        5.70913e-09
+xsys.l_cout_o                      5.70912e-09
+xsys.xffo_s0.n1                       0.551509
+xsys.xffo_s0.x                     1.55892e-06
+xsys.xffo_s0.y                             1.8
+xsys.xffo_s0.n2                      0.0394492
+xsys.xffo_s0.qb                       0.205546
+xsys.xffo_s0.n3                    3.99974e-09
+q_s0                                   1.79999
+xsys.xffo_s1.n1                       0.430402
+xsys.xffo_s1.x                     1.84598e-08
+xsys.xffo_s1.y                             1.8
+xsys.xffo_s1.n2                      0.0394483
+xsys.xffo_s1.qb                       0.205546
+xsys.xffo_s1.n3                    3.99974e-09
+q_s1                                   1.79999
+xsys.xffo_s2.n1                       0.430402
+xsys.xffo_s2.x                     1.84598e-08
+xsys.xffo_s2.y                             1.8
+xsys.xffo_s2.n2                      0.0394483
+xsys.xffo_s2.qb                       0.205546
+xsys.xffo_s2.n3                    3.99974e-09
+q_s2                                   1.79999
+xsys.xffo_s3.n1                       0.430402
+xsys.xffo_s3.x                     1.84598e-08
+xsys.xffo_s3.y                             1.8
+xsys.xffo_s3.n2                      0.0394483
+xsys.xffo_s3.qb                       0.205546
+xsys.xffo_s3.n3                    3.99974e-09
+q_s3                                   1.79999
+xsys.xffo_cout.n1                     0.430402
+xsys.xffo_cout.x                   1.84597e-08
+xsys.xffo_cout.y                           1.8
+xsys.xffo_cout.n2                    0.0381084
+xsys.xffo_cout.qb                      0.65034
+xsys.xffo_cout.n3                  3.43082e-09
+q_cout                                 1.71358
+xsys.lq_q_s0_o                     7.11748e-09
+xsys.lq_q_s1_o                     7.11748e-09
+xsys.lq_q_s2_o                     7.11748e-09
+xsys.lq_q_s3_o                     7.11748e-09
+xsys.lq_q_cout_o                   5.82536e-08
+ina0_s                                       0
+ina0_m                                     1.8
+inb0_s                                       0
+inb0_m                                     1.8
+ina1_s                                     1.8
+ina1_m                             7.11605e-09
+inb1_s                                       0
+inb1_m                                     1.8
+ina2_s                                       0
+ina2_m                                     1.8
+inb2_s                                     1.8
+inb2_m                             7.11605e-09
+ina3_s                                     1.8
+ina3_m                             7.11605e-09
+inb3_s                                       0
+inb3_m                                     1.8
+inc0_s                                     1.8
+inc0_m                             7.11605e-09
+vinc0#branch                                 0
+vinb3#branch                                 0
+vina3#branch                                 0
+vinb2#branch                                 0
+vina2#branch                                 0
+vinb1#branch                                 0
+vina1#branch                                 0
+vinb0#branch                                 0
+vina0#branch                                 0
+vclk#branch                                  0
+vdrv#branch                                  0
+vdd#branch                        -0.000864771
+
+ Reference value :  7.05790e-10 Reference value :  1.56158e-09 Reference value :  2.41330e-09 Reference value :  3.32902e-09 Reference value :  4.24074e-09 Reference value :  5.16446e-09 Reference value :  6.10818e-09
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+
+No. of Data Rows : 1784
+iavg                =  -3.29751e-03 from=  1.39158e-09 to=  6.03058e-09
+pavg_mw = 5.935518e+00
+energy_per_cycle_pj = 2.753249e+00
+pdp_fj = 2.234723e+03
+
+The file "../plots/ngspice_svg/q11-power-sch.svg" has the Scalable Vector Graphics format.
+Note: Simulation executed from .control section 

@@ -1,0 +1,24 @@
+.subckt nor2_extracted a b y vdd gnd
+M1000 a_11_46# a vdd vdd CMOSP w=27 l=2
++  ad=162 pd=66 as=135 ps=64
+M1001 y a gnd Gnd CMOSN w=9 l=2
++  ad=54 pd=30 as=90 ps=56
+M1002 y b a_11_46# vdd CMOSP w=27 l=2
++  ad=135 pd=64 as=0 ps=0
+M1003 gnd b y Gnd CMOSN w=9 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 vdd a 0.06fF
+C1 vdd b 0.06fF
+C2 y a 0.14fF
+C3 y gnd 0.23fF
+C4 b y 0.26fF
+C5 gnd a 0.04fF
+C6 b a 0.12fF
+C7 b gnd 0.04fF
+C8 vdd y 0.14fF
+C9 gnd Gnd 0.10fF
+C10 y Gnd 0.10fF
+C11 b Gnd 0.22fF
+C12 a Gnd 0.26fF
+C13 vdd Gnd 1.81fF
+.ends nor2_extracted

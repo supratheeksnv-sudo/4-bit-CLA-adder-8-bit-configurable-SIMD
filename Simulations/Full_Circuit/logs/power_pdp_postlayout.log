@@ -1,0 +1,246 @@
+Warning: can't find the initialization file spinit.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * supratheek-2025102064 : q11 average power over 10 cycles of random inputs at the handout f_max = 1/(tpd,max+tsetup+thold) = 1.655 ghz, postlayout
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdrv                                       1.8
+xchip.clk_b                                1.8
+clk_in                                       0
+xchip.lq_q_s0/y                    3.74311e-08
+q_s0                                   1.72815
+s0                                     1.79915
+xchip.adder/pb0                            1.8
+c0                                     1.79915
+xchip.adder/p0                     2.36325e-08
+s1                                         1.8
+xchip.adder/p1                     2.36325e-08
+xchip.adder/c1b                    6.34784e-09
+xchip.adder/pb1                            1.8
+s2                                         1.8
+xchip.adder/pb2                            1.8
+xchip.adder/c2                             1.8
+xchip.adder/p2                     2.36325e-08
+s3                                         1.8
+xchip.adder/pb3                            1.8
+xchip.adder/c3                             1.8
+xchip.adder/p3                     2.14524e-07
+xchip.adder/l_s1/y                 7.78692e-09
+xchip.adder/l_s0/y                   7.936e-09
+xchip.adder/l_s2/y                 7.78692e-09
+xchip.adder/l_s3/y                 7.78692e-09
+xchip.adder/l_cout/y               7.78691e-09
+cout                                       1.8
+xchip.adder/tb1                    1.71332e-09
+xchip.adder/tb2                    1.71331e-09
+xchip.adder/gb1                    2.00778e-08
+xchip.adder/gb2                    2.00778e-08
+a0                                     1.79915
+b0                                     1.79915
+xchip.adder/gb3                    1.85413e-07
+xchip.adder/tb3                    5.07556e-09
+xchip.adder/pg/tb0                 1.71333e-09
+a1                                     1.79915
+b1                                     1.79915
+a2                                     1.79915
+b2                                     1.79915
+a3                                     1.67964
+b3                                     1.79915
+xchip.adder/pg/gb0                 2.00778e-08
+xchip.lq_q_s1/y                    3.95979e-08
+q_s1                                   1.72815
+xchip.lq_q_s3/y                    3.95978e-08
+q_s3                                   1.72815
+xchip.lq_q_s2/y                    3.95978e-08
+q_s2                                   1.72815
+xchip.ffo_cout/y                           1.8
+clk                                6.69925e-09
+xchip.ffo_cout/qb                     0.642213
+q_cout                                 1.72815
+xchip.ffo_cout/x                   2.40775e-08
+xchip.ffo_s0/y                             1.8
+xchip.ffo_s0/qb                       0.642213
+xchip.ffo_s0/x                     2.44487e-08
+xchip.ffo_s1/y                             1.8
+xchip.ffo_s1/qb                       0.642213
+xchip.ffo_s1/x                     2.40775e-08
+xchip.ffo_s2/y                             1.8
+xchip.ffo_s2/qb                       0.642213
+xchip.ffo_s2/x                     2.40775e-08
+xchip.ffo_s3/y                             1.8
+xchip.ffo_s3/qb                       0.642213
+xchip.ffo_s3/x                     2.40775e-08
+xchip.lq_q_cout/y                  4.37145e-08
+xchip.ffc0/y                               1.8
+xchip.ffc0/qb                         0.378788
+xchip.ffc0/x                       2.34388e-08
+inc0                                       1.8
+xchip.ffb0/y                               1.8
+xchip.ffb0/qb                         0.378789
+xchip.ffb0/x                               1.8
+inb0                               6.63307e-09
+xchip.ffa0/y                               1.8
+xchip.ffa0/qb                         0.378789
+xchip.ffa0/x                               1.8
+ina0                               6.63307e-09
+xchip.ffb1/y                               1.8
+xchip.ffb1/qb                         0.378789
+xchip.ffb1/x                               1.8
+inb1                               6.63307e-09
+xchip.ffb2/y                               1.8
+xchip.ffb2/qb                         0.378788
+xchip.ffb2/x                       2.34388e-08
+inb2                                       1.8
+xchip.ffa1/y                               1.8
+xchip.ffa1/qb                         0.378788
+xchip.ffa1/x                       2.34388e-08
+ina1                                       1.8
+xchip.ffb3/y                               1.8
+xchip.ffb3/qb                         0.378789
+xchip.ffb3/x                               1.8
+inb3                               6.63307e-09
+xchip.ffa2/y                               1.8
+xchip.ffa2/qb                         0.378789
+xchip.ffa2/x                               1.8
+ina2                               6.63307e-09
+xchip.ffa3/y                               1.8
+xchip.ffa3/qb                         0.650341
+xchip.ffa3/x                        1.8728e-08
+ina3                                       1.8
+ina0_s                                       0
+ina0_m                                     1.8
+inb0_s                                       0
+inb0_m                                     1.8
+ina1_s                                     1.8
+ina1_m                             7.11605e-09
+inb1_s                                       0
+inb1_m                                     1.8
+ina2_s                                       0
+ina2_m                                     1.8
+inb2_s                                     1.8
+inb2_m                             7.11605e-09
+ina3_s                                     1.8
+ina3_m                             7.11605e-09
+inb3_s                                       0
+inb3_m                                     1.8
+inc0_s                                     1.8
+inc0_m                             7.11605e-09
+vinc0#branch                                 0
+vinb3#branch                                 0
+vina3#branch                                 0
+vinb2#branch                                 0
+vina2#branch                                 0
+vinb1#branch                                 0
+vina1#branch                                 0
+vinb0#branch                                 0
+vina0#branch                                 0
+vclk#branch                                  0
+vdrv#branch                                  0
+vdd#branch                        -0.000310378
+
+ Reference value :  7.74220e-10 Reference value :  1.63444e-09 Reference value :  2.53488e-09 Reference value :  3.42110e-09 Reference value :  4.35154e-09 Reference value :  5.30776e-09 Reference value :  6.16820e-09 Reference value :  7.06682e-09 Reference value :  8.01286e-09
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+
+No. of Data Rows : 2240
+iavg                =  -3.05656e-03 from=  1.81266e-09 to=  7.85526e-09
+pavg_mw = 5.501817e+00
+energy_per_cycle_pj = 3.324308e+00
+pdp_fj = 2.750909e+03
+
+The file "../plots/ngspice_svg/q11-power-post.svg" has the Scalable Vector Graphics format.
+Note: Simulation executed from .control section 

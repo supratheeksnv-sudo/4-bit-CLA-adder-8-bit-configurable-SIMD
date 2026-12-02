@@ -1,0 +1,160 @@
+magic
+tech scmos
+timestamp 1795086800
+<< checkpaint >>
+rect -73 -27 177 721
+rect -67 -67 171 -27
+<< nwell >>
+rect -6 562 110 654
+rect -6 388 110 480
+rect -6 214 110 306
+rect -6 40 110 132
+<< metal1 >>
+rect 0 647 88 652
+rect 93 647 104 652
+rect 0 646 104 647
+rect 34 599 40 646
+rect 4 559 8 561
+rect 4 556 41 559
+rect 0 527 104 528
+rect 0 522 11 527
+rect 16 522 104 527
+rect 0 473 88 478
+rect 93 473 104 478
+rect 0 472 104 473
+rect 34 425 40 472
+rect 4 385 8 387
+rect 4 382 41 385
+rect 0 353 104 354
+rect 0 348 11 353
+rect 16 348 104 353
+rect 0 299 88 304
+rect 93 299 104 304
+rect 0 298 104 299
+rect 34 251 40 298
+rect 4 211 8 213
+rect 4 208 41 211
+rect 4 187 7 200
+rect 4 184 30 187
+rect 0 179 104 180
+rect 0 174 11 179
+rect 16 174 104 179
+rect 0 125 88 130
+rect 93 125 104 130
+rect 0 124 104 125
+rect 34 77 40 124
+rect 4 37 8 39
+rect 4 34 41 37
+rect 0 5 104 6
+rect 0 0 11 5
+rect 16 0 104 5
+<< m2contact >>
+rect 3 561 8 566
+rect 3 387 8 392
+rect 3 213 8 218
+rect 3 200 8 205
+rect 30 183 35 188
+rect 3 39 8 44
+<< metal2 >>
+rect 0 566 7 567
+rect 0 562 3 566
+rect 38 555 41 571
+rect 56 557 100 560
+rect 0 552 41 555
+rect 0 550 7 552
+rect 0 540 7 543
+rect 63 540 66 551
+rect 0 538 66 540
+rect 97 543 100 557
+rect 97 538 104 543
+rect 4 537 66 538
+rect 0 392 7 393
+rect 0 388 3 392
+rect 38 381 41 397
+rect 56 383 100 386
+rect 0 378 41 381
+rect 0 376 7 378
+rect 0 366 7 369
+rect 63 366 66 377
+rect 0 364 66 366
+rect 97 369 100 383
+rect 97 364 104 369
+rect 4 363 66 364
+rect 0 218 7 219
+rect 0 214 3 218
+rect 0 205 7 207
+rect 0 202 3 205
+rect 38 195 41 223
+rect 56 209 100 212
+rect 0 192 41 195
+rect 0 190 7 192
+rect 63 187 66 203
+rect 97 195 100 209
+rect 97 190 104 195
+rect 35 184 66 187
+rect 0 44 7 45
+rect 0 40 3 44
+rect 38 33 41 49
+rect 56 35 100 38
+rect 0 30 41 33
+rect 0 28 7 30
+rect 0 18 7 21
+rect 63 18 66 29
+rect 0 16 66 18
+rect 97 21 100 35
+rect 97 16 104 21
+rect 4 15 66 16
+<< m123contact >>
+rect 88 647 93 652
+rect 11 522 16 527
+rect 88 473 93 478
+rect 11 348 16 353
+rect 88 299 93 304
+rect 11 174 16 179
+rect 88 125 93 130
+rect 11 0 16 5
+<< metal3 >>
+rect 11 527 16 528
+rect 11 353 16 522
+rect 11 179 16 348
+rect 11 5 16 174
+rect 88 478 93 647
+rect 88 304 93 473
+rect 88 130 93 299
+rect 88 124 93 125
+use sum_cell s3 ../Cells
+timestamp 1795086800
+transform 1 0 34 0 1 522
+box -6 0 42 85
+use sum_cell s2 ../Cells
+timestamp 1795086800
+transform 1 0 34 0 1 348
+box -6 0 42 85
+use sum_cell s1 ../Cells
+timestamp 1795086800
+transform 1 0 34 0 1 174
+box -6 0 42 85
+use sum_cell s0 ../Cells
+timestamp 1795086800
+transform 1 0 34 0 1 0
+box -6 0 42 85
+<< labels >>
+rlabel m123contact 13 3 13 3 0 gnd
+rlabel m123contact 91 649 91 649 0 vdd
+rlabel metal2 4 18 4 18 0 p0
+rlabel metal2 4 192 4 192 0 p1
+rlabel metal2 4 366 4 366 0 p2
+rlabel metal2 4 540 4 540 0 p3
+rlabel metal2 4 30 4 30 0 pb0
+rlabel m2contact 4 204 4 204 0 pb1
+rlabel metal2 4 378 4 378 0 pb2
+rlabel metal2 4 552 4 552 0 pb3
+rlabel m2contact 4 42 4 42 0 c0
+rlabel m2contact 4 216 4 216 0 c1b
+rlabel m2contact 4 390 4 390 0 c2
+rlabel m2contact 4 564 4 564 0 c3
+rlabel metal2 99 18 99 18 0 s0
+rlabel metal2 99 192 99 192 0 s1
+rlabel metal2 99 366 99 366 0 s2
+rlabel metal2 99 540 99 540 0 s3
+<< end >>

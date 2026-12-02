@@ -1,0 +1,165 @@
+Warning: can't find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * supratheek-2025102064 : true worst case (exhaustive search): a=0001 b=1110 c0=1, a0 1->0 at 1 ns and 0->1 at 3 ns (schematic). gives s3 rising = 373.3 ps (exhaustive sweep: 376.5 ps; small difference from the sweep's input drivers and previous-edge history)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a0_s                                       1.8
+a0_m                               5.60727e-09
+a0                                         1.8
+b0_s                                         0
+b0_m                                       1.8
+b0                                 5.26858e-09
+a1_s                                         0
+a1_m                                       1.8
+a1                                 5.26858e-09
+b1_s                                       1.8
+b1_m                               5.60727e-09
+b1                                         1.8
+a2_s                                         0
+a2_m                                       1.8
+a2                                 5.26858e-09
+b2_s                                       1.8
+b2_m                               5.60727e-09
+b2                                         1.8
+a3_s                                         0
+a3_m                                       1.8
+a3                                 5.26858e-09
+b3_s                                       1.8
+b3_m                               5.60727e-09
+b3                                         1.8
+ci_s                                       1.8
+ci_m                               5.60727e-09
+c0                                         1.8
+xcla.gb0                                   1.8
+xcla.xgb0.x1                       1.18125e-08
+xcla.xtb0.x1                          0.431265
+xcla.tb0                           8.10455e-09
+xcla.p0                                    1.8
+xcla.xp0.x1                            1.41806
+xcla.xp0.x2                                1.8
+xcla.pb0                           1.45548e-08
+xcla.xpb0.x1                               1.8
+xcla.xpb0.x2                       7.27739e-09
+xcla.gb1                                   1.8
+xcla.xgb1.x1                           1.41853
+xcla.xtb1.x1                               1.8
+xcla.tb1                            8.1863e-09
+xcla.p1                                    1.8
+xcla.xp1.x1                        1.16534e-08
+xcla.xp1.x2                                1.8
+xcla.pb1                           1.67108e-08
+xcla.xpb1.x1                          0.443593
+xcla.xpb1.x2                       8.35542e-09
+xcla.gb2                                   1.8
+xcla.xgb2.x1                           1.41853
+xcla.xtb2.x1                               1.8
+xcla.tb2                            8.1863e-09
+xcla.p2                                    1.8
+xcla.xp2.x1                        1.16534e-08
+xcla.xp2.x2                                1.8
+xcla.pb2                           1.67108e-08
+xcla.xpb2.x1                          0.443593
+xcla.xpb2.x2                       8.35542e-09
+xcla.gb3                                   1.8
+xcla.xgb3.x1                           1.41853
+xcla.xtb3.x1                               1.8
+xcla.tb3                            8.1863e-09
+xcla.p3                                    1.8
+xcla.xp3.x1                        1.16534e-08
+xcla.xp3.x2                                1.8
+xcla.pb3                           2.59222e-08
+xcla.xpb3.x1                          0.440076
+xcla.xpb3.x2                       1.29611e-08
+xcla.c1b                           2.82278e-08
+xcla.xc1_0.xa                      2.82278e-08
+xcla.xc1_0.xb                      1.41139e-08
+xcla.xc1_0.ya                              1.8
+xcla.xc1_0.yb                              1.8
+xcla.xc1_1.xa                      2.82278e-08
+xcla.xc1_1.xb                      1.41139e-08
+xcla.xc1_1.ya                              1.8
+xcla.xc1_1.yb                              1.8
+xcla.c2                                    1.8
+xcla.xc2.x1                                1.8
+xcla.xc2.x2                        1.47582e-08
+xcla.c3                                    1.8
+xcla.xc3_0.x1                      2.34103e-08
+xcla.xc3_0.x2                      4.09445e-08
+xcla.xc3_0.x4                              1.8
+xcla.xc3_0.x5                              1.8
+xcla.xc3_1.x1                       2.7176e-08
+xcla.xc3_1.x2                      4.89196e-08
+xcla.xc3_1.x4                              1.8
+xcla.xc3_1.x5                              1.8
+cout                                       1.8
+xcla.xc4.na                        2.86164e-08
+xcla.xc4.nb                        5.10044e-08
+xcla.xc4.nc                        6.65614e-08
+xcla.xc4.pa                                1.8
+xcla.xc4.pb                                1.8
+xcla.xc4.pc                                1.8
+s0                                 4.52446e-08
+xcla.xs0.xp                                1.8
+xcla.xs0.xn                        2.26223e-08
+s1                                 4.39661e-08
+xcla.xs1.xp                           0.428844
+xcla.xs1.xn                         2.1818e-08
+s2                                 4.52446e-08
+xcla.xs2.xp                                1.8
+xcla.xs2.xn                        2.26223e-08
+s3                                 4.09415e-08
+xcla.xs3.xp                                1.8
+xcla.xs3.xn                        2.04707e-08
+s0_l                                       1.8
+s1_l                                       1.8
+s2_l                                       1.8
+s3_l                                       1.8
+cout_l                             7.11608e-09
+s0_ff                                      1.8
+s1_ff                                      1.8
+s2_ff                                      1.8
+s3_ff                                      1.8
+cout_ff                            7.11608e-09
+vci#branch                                   0
+vb3#branch                                   0
+va3#branch                                   0
+vb2#branch                                   0
+va2#branch                                   0
+vb1#branch                                   0
+va1#branch                                   0
+vb0#branch                                   0
+va0#branch                                   0
+vdd#branch                        -1.19831e-09
+
+ Reference value :  3.06280e-10 Reference value :  7.01280e-10 Reference value :  1.04750e-09 Reference value :  1.34450e-09 Reference value :  1.63550e-09 Reference value :  2.01750e-09 Reference value :  2.42650e-09 Reference value :  2.83650e-09 Reference value :  3.27550e-09 Reference value :  3.70250e-09 Reference value :  4.25550e-09 Reference value :  4.77550e-09
+No. of Data Rows : 5020
+t_s0_lh             =  2.48337e-10 targ=  1.38033e-09 trig=  1.13199e-09
+t_s0_hl             =  2.48897e-10 targ=  3.38305e-09 trig=  3.13415e-09
+t_s1_lh             =  2.31011e-10 targ=  1.36300e-09 trig=  1.13199e-09
+t_s1_hl             =  1.51651e-10 targ=  3.28581e-09 trig=  3.13415e-09
+t_s2_lh             =  3.57118e-10 targ=  1.48911e-09 trig=  1.13199e-09
+t_s2_hl             =  3.00735e-10 targ=  3.43489e-09 trig=  3.13415e-09
+t_s3_lh             =  3.73298e-10 targ=  1.50529e-09 trig=  1.13199e-09
+t_s3_hl             =  3.34198e-10 targ=  3.46835e-09 trig=  3.13415e-09
+t_cout_hl           =  3.55387e-10 targ=  1.48738e-09 trig=  1.13199e-09
+
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+t_cout_lh           =  3.17278e-10 targ=  3.45143e-09 trig=  3.13415e-09
+tpd_worst = 3.732981e-10
+
+The file "../plots/ngspice_svg/q9-worst-a0-sch.svg" has the Scalable Vector Graphics format.
+Note: Simulation executed from .control section 

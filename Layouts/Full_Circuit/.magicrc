@@ -1,0 +1,6 @@
+# Supratheek-2025102064 : loads the course technology and finds the sub-cells
+tech load "../../Technology Files/SCN6M_DEEP.09.tech27"
+addpath ../Cells
+addpath ../Blocks
+addpath ../Adder
+addpath ../SIMD_Adder

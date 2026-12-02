@@ -1,0 +1,40 @@
+magic
+tech scmos
+timestamp 1795090206
+<< checkpaint >>
+rect -73 -27 233 199
+rect -67 -67 227 -27
+<< nwell >>
+rect -6 40 166 132
+<< metal1 >>
+rect 0 124 160 130
+rect 34 62 40 124
+rect 66 66 72 124
+rect 106 83 112 124
+rect 47 30 73 33
+rect 85 30 90 40
+rect 104 34 113 37
+rect 38 20 43 30
+rect 104 27 107 34
+rect 87 24 107 27
+rect 118 10 122 79
+rect 0 0 160 6
+use inv_gate_out go ../Cells
+timestamp 1795090206
+transform 1 0 106 0 1 0
+box -6 0 26 91
+use nand2_gate gn ../Cells
+timestamp 1795090206
+transform 1 0 66 0 1 0
+box -6 0 34 74
+use inv_mode gi ../Cells
+timestamp 1795090206
+transform 1 0 34 0 1 0
+box -6 0 26 70
+<< labels >>
+rlabel metal1 48 31 48 31 0 mode_b
+rlabel metal1 88 25 88 25 0 x
+rlabel metal1 87 35 87 35 0 cin
+rlabel metal1 40 25 40 25 0 mode
+rlabel metal1 120 44 120 44 0 cout
+<< end >>

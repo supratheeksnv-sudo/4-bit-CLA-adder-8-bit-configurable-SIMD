@@ -1,0 +1,61 @@
+.subckt oaicc_extracted g t gg tt c y vdd gnd
+M1000 a_35_10# tt y Gnd CMOSN w=10 l=2
++  ad=110 pd=62 as=95 ps=56
+M1001 a_19_86# t vdd vdd CMOSP w=20 l=2
++  ad=373 pd=118 as=107 ps=52
+M1002 a_35_10# gg a_11_10# Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=107 ps=62
+M1003 a_43_86# c y vdd CMOSP w=20 l=2
++  ad=120 pd=52 as=148 ps=76
+M1004 a_11_10# g gnd Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=50 ps=30
+M1005 y t a_11_10# Gnd CMOSN w=7 l=2
++  ad=0 pd=0 as=0 ps=0
+M1006 y gg a_19_86# vdd CMOSP w=13 l=2
++  ad=0 pd=0 as=0 ps=0
+M1007 y c a_35_10# Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1008 a_19_86# tt a_43_86# vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1009 vdd g y vdd CMOSP w=7 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 t y 0.13fF
+C1 t vdd 0.41fF
+C2 tt a_19_86# 0.01fF
+C3 y a_19_86# 0.20fF
+C4 y tt 0.33fF
+C5 a_11_10# gnd 0.19fF
+C6 c a_19_86# 0.01fF
+C7 gg a_19_86# 0.01fF
+C8 c tt 0.29fF
+C9 vdd a_19_86# 0.70fF
+C10 c y 0.20fF
+C11 a_11_10# t 0.06fF
+C12 tt vdd 0.41fF
+C13 gg y 0.20fF
+C14 y vdd 0.82fF
+C15 c gg 0.29fF
+C16 c vdd 0.41fF
+C17 gg vdd 0.45fF
+C18 a_35_10# gnd 0.08fF
+C19 a_11_10# y 0.51fF
+C20 t g 0.29fF
+C21 a_11_10# gg 0.06fF
+C22 y g 0.06fF
+C23 a_35_10# tt 0.01fF
+C24 y a_35_10# 0.79fF
+C25 c a_35_10# 0.06fF
+C26 vdd g 0.49fF
+C27 a_11_10# a_35_10# 0.21fF
+C28 y gnd 0.08fF
+C29 a_35_10# Gnd 0.29fF
+C30 a_11_10# Gnd 0.23fF
+C31 gnd Gnd 0.19fF
+C32 y Gnd 0.16fF
+C33 tt Gnd 0.15fF
+C34 c Gnd 0.15fF
+C35 gg Gnd 0.15fF
+C36 t Gnd 0.16fF
+C37 g Gnd 0.15fF
+C38 vdd Gnd 5.95fF
+.ends oaicc_extracted

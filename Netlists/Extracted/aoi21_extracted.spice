@@ -1,0 +1,36 @@
+.subckt aoi21_extracted a1 a2 b y vdd gnd
+M1000 y a1 a_4_67# vdd CMOSP w=10 l=2
++  ad=60 pd=32 as=110 ps=62
+M1001 a_11_10# a1 y Gnd CMOSN w=8 l=2
++  ad=48 pd=28 as=60 ps=44
+M1002 a_4_67# a2 y vdd CMOSP w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1003 gnd a2 a_11_10# Gnd CMOSN w=8 l=2
++  ad=44 pd=28 as=0 ps=0
+M1004 vdd b a_4_67# vdd CMOSP w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1005 y b gnd Gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 a1 a_4_67# 0.06fF
+C1 a_4_67# b 0.06fF
+C2 vdd a_4_67# 0.40fF
+C3 y a2 0.20fF
+C4 a1 a2 0.23fF
+C5 a2 b 0.23fF
+C6 vdd a2 0.28fF
+C7 a1 y 0.13fF
+C8 y b 0.33fF
+C9 vdd y 0.25fF
+C10 a1 vdd 0.19fF
+C11 gnd y 0.21fF
+C12 vdd b 0.19fF
+C13 a_4_67# a2 0.01fF
+C14 y a_4_67# 0.58fF
+C15 gnd Gnd 0.17fF
+C16 y Gnd 0.18fF
+C17 a_4_67# Gnd 0.00fF
+C18 b Gnd 0.30fF
+C19 a2 Gnd 0.18fF
+C20 a1 Gnd 0.27fF
+C21 vdd Gnd 2.56fF
+.ends aoi21_extracted

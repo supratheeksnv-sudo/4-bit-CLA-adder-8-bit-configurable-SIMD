@@ -1,0 +1,13 @@
+**/Plots/*/data/*.dat
+Verilog/build/
+*.vvp
+*.ext
+b3v32check.log
+**/*.cache/
+**/*.ip_user_files/
+**/*.sim/
+**/.Xil/
+*.jou
+vivado*.log
+webtalk*
+usage_statistics_webtalk.*

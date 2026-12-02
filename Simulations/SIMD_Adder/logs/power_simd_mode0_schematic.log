@@ -1,0 +1,242 @@
+Warning: can't find the initialization file spinit.
+Warning: redefinition of .subckt cla4_sch, ignored
+
+Note: No compatibility mode selected!
+
+
+Circuit: * supratheek-2025102064 : part ii power: simd adder, simd_mode = 0, 10 cycles of random inputs at t = 901.5 ps (1.109 ghz), schematic
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a0                                           0
+a1                                         1.8
+a2                                           0
+a3                                           0
+a4                                           0
+a5                                           0
+a6                                           0
+a7                                         1.8
+b0                                         1.8
+b1                                         1.8
+b2                                         1.8
+b3                                           0
+b4                                         1.8
+b5                                         1.8
+b6                                           0
+b7                                         1.8
+cin                                          0
+mode                                         0
+xsimd.xcla0.gb0                            1.8
+xsimd.xcla0.xgb0.x1                    1.41853
+xsimd.xcla0.xtb0.x1                        1.8
+xsimd.xcla0.tb0                    8.18629e-09
+xsimd.xcla0.p0                             1.8
+xsimd.xcla0.xp0.x1                 1.16534e-08
+xsimd.xcla0.xp0.x2                         1.8
+xsimd.xcla0.pb0                    1.67109e-08
+xsimd.xcla0.xpb0.x1                   0.443593
+xsimd.xcla0.xpb0.x2                8.35543e-09
+xsimd.xcla0.gb1                    1.49649e-08
+xsimd.xcla0.xgb1.x1                7.48245e-09
+xsimd.xcla0.xtb1.x1                     1.7564
+xsimd.xcla0.tb1                    1.28903e-09
+xsimd.xcla0.p1                     1.72753e-08
+xsimd.xcla0.xp1.x1                 8.63763e-09
+xsimd.xcla0.xp1.x2                         1.8
+xsimd.xcla0.pb1                            1.8
+xsimd.xcla0.xpb1.x1                        1.8
+xsimd.xcla0.xpb1.x2                    1.43433
+xsimd.xcla0.gb2                            1.8
+xsimd.xcla0.xgb2.x1                    1.41853
+xsimd.xcla0.xtb2.x1                        1.8
+xsimd.xcla0.tb2                    8.18629e-09
+xsimd.xcla0.p2                             1.8
+xsimd.xcla0.xp2.x1                 1.16534e-08
+xsimd.xcla0.xp2.x2                         1.8
+xsimd.xcla0.pb2                    1.67108e-08
+xsimd.xcla0.xpb2.x1                   0.443593
+xsimd.xcla0.xpb2.x2                8.35542e-09
+xsimd.xcla0.gb3                            1.8
+xsimd.xcla0.xgb3.x1                  0.0400459
+xsimd.xcla0.xtb3.x1                        1.8
+xsimd.xcla0.tb3                            1.8
+xsimd.xcla0.p3                     1.41283e-08
+xsimd.xcla0.xp3.x1                 7.02541e-09
+xsimd.xcla0.xp3.x2                    0.430775
+xsimd.xcla0.pb3                            1.8
+xsimd.xcla0.xpb3.x1                        1.8
+xsimd.xcla0.xpb3.x2                2.33067e-08
+xsimd.xcla0.c1b                            1.8
+xsimd.xcla0.xc1_0.xa               1.22926e-08
+xsimd.xcla0.xc1_0.xb               1.22925e-08
+xsimd.xcla0.xc1_0.ya                       1.8
+xsimd.xcla0.xc1_0.yb                       1.8
+xsimd.xcla0.xc1_1.xa               1.22926e-08
+xsimd.xcla0.xc1_1.xb               1.22925e-08
+xsimd.xcla0.xc1_1.ya                       1.8
+xsimd.xcla0.xc1_1.yb                       1.8
+xsimd.xcla0.c2                             1.8
+xsimd.xcla0.xc2.x1                         1.8
+xsimd.xcla0.xc2.x2                     1.41697
+xsimd.xcla0.c3                             1.8
+xsimd.xcla0.xc3_0.x1                1.7301e-08
+xsimd.xcla0.xc3_0.x2                   1.41665
+xsimd.xcla0.xc3_0.x4                       1.8
+xsimd.xcla0.xc3_0.x5                       1.8
+xsimd.xcla0.xc3_1.x1                1.7301e-08
+xsimd.xcla0.xc3_1.x2                   1.41665
+xsimd.xcla0.xc3_1.x4                       1.8
+xsimd.xcla0.xc3_1.x5                       1.8
+xsimd.cout0                        4.86311e-08
+xsimd.xcla0.xc4.na                  1.6966e-08
+xsimd.xcla0.xc4.nb                  1.6966e-08
+xsimd.xcla0.xc4.nc                 4.86311e-08
+xsimd.xcla0.xc4.pa                    0.472956
+xsimd.xcla0.xc4.pb                    0.456743
+xsimd.xcla0.xc4.pc                    0.461916
+s0                                         1.8
+xsimd.xcla0.xs0.xp                         1.8
+xsimd.xcla0.xs0.xn                 1.16534e-08
+s1                                 3.77334e-08
+xsimd.xcla0.xs1.xp                         1.8
+xsimd.xcla0.xs1.xn                 1.88667e-08
+s2                                 3.77334e-08
+xsimd.xcla0.xs2.xp                         1.8
+xsimd.xcla0.xs2.xn                 1.88667e-08
+s3                                         1.8
+xsimd.xcla0.xs3.xp                         1.8
+xsimd.xcla0.xs3.xn                     1.41806
+xsimd.xcla1.gb0                            1.8
+xsimd.xcla1.xgb0.x1                    1.41853
+xsimd.xcla1.xtb0.x1                        1.8
+xsimd.xcla1.tb0                    8.18629e-09
+xsimd.xcla1.p0                             1.8
+xsimd.xcla1.xp0.x1                 1.16534e-08
+xsimd.xcla1.xp0.x2                         1.8
+xsimd.xcla1.pb0                    1.67109e-08
+xsimd.xcla1.xpb0.x1                   0.443593
+xsimd.xcla1.xpb0.x2                8.35543e-09
+xsimd.xcla1.gb1                            1.8
+xsimd.xcla1.xgb1.x1                    1.41853
+xsimd.xcla1.xtb1.x1                        1.8
+xsimd.xcla1.tb1                    8.18629e-09
+xsimd.xcla1.p1                             1.8
+xsimd.xcla1.xp1.x1                 1.16534e-08
+xsimd.xcla1.xp1.x2                         1.8
+xsimd.xcla1.pb1                    1.67108e-08
+xsimd.xcla1.xpb1.x1                   0.443593
+xsimd.xcla1.xpb1.x2                8.35542e-09
+xsimd.xcla1.gb2                            1.8
+xsimd.xcla1.xgb2.x1                  0.0400459
+xsimd.xcla1.xtb2.x1                        1.8
+xsimd.xcla1.tb2                            1.8
+xsimd.xcla1.p2                     1.41284e-08
+xsimd.xcla1.xp2.x1                 7.02543e-09
+xsimd.xcla1.xp2.x2                    0.430775
+xsimd.xcla1.pb2                            1.8
+xsimd.xcla1.xpb2.x1                        1.8
+xsimd.xcla1.xpb2.x2                2.33067e-08
+xsimd.xcla1.gb3                    1.49649e-08
+xsimd.xcla1.xgb3.x1                7.48245e-09
+xsimd.xcla1.xtb3.x1                    1.75641
+xsimd.xcla1.tb3                    1.28904e-09
+xsimd.xcla1.p3                     2.65455e-08
+xsimd.xcla1.xp3.x1                 1.32727e-08
+xsimd.xcla1.xp3.x2                         1.8
+xsimd.xcla1.pb3                            1.8
+xsimd.xcla1.xpb3.x1                        1.8
+xsimd.xcla1.xpb3.x2                    1.42821
+xsimd.xcla1.c1b                            1.8
+xsimd.xcla1.xc1_0.xa               7.55615e-09
+xsimd.cin1                         1.05023e-08
+xsimd.xcla1.xc1_0.xb               7.55615e-09
+xsimd.xcla1.xc1_0.ya                       1.8
+xsimd.xcla1.xc1_0.yb                       1.8
+xsimd.xcla1.xc1_1.xa               7.55615e-09
+xsimd.xcla1.xc1_1.xb               7.55615e-09
+xsimd.xcla1.xc1_1.ya                       1.8
+xsimd.xcla1.xc1_1.yb                       1.8
+xsimd.xcla1.c2                     4.25959e-08
+xsimd.xcla1.xc2.x1                         1.8
+xsimd.xcla1.xc2.x2                 2.12979e-08
+xsimd.xcla1.c3                       2.293e-08
+xsimd.xcla1.xc3_0.x1               1.24251e-08
+xsimd.xcla1.xc3_0.x2               1.76775e-08
+xsimd.xcla1.xc3_0.x4                   1.74607
+xsimd.xcla1.xc3_0.x5                   1.74607
+xsimd.xcla1.xc3_1.x1               1.21709e-08
+xsimd.xcla1.xc3_1.x2               1.75505e-08
+xsimd.xcla1.xc3_1.x4                   1.74916
+xsimd.xcla1.xc3_1.x5                   1.74916
+cout                                       1.8
+xsimd.xcla1.xc4.na                     1.38675
+xsimd.xcla1.xc4.nb                     1.40868
+xsimd.xcla1.xc4.nc                     1.42289
+xsimd.xcla1.xc4.pa                         1.8
+xsimd.xcla1.xc4.pb                         1.8
+xsimd.xcla1.xc4.pc                         1.8
+s4                                         1.8
+xsimd.xcla1.xs0.xp                         1.8
+xsimd.xcla1.xs0.xn                 8.06592e-09
+s5                                         1.8
+xsimd.xcla1.xs1.xp                         1.8
+xsimd.xcla1.xs1.xn                     1.41448
+s6                                 5.91904e-08
+xsimd.xcla1.xs2.xp                    0.428844
+xsimd.xcla1.xs2.xn                 2.93346e-08
+s7                                 3.62262e-08
+xsimd.xcla1.xs3.xp                    0.433555
+xsimd.xcla1.xs3.xn                 1.79536e-08
+xsimd.xcg.mode_b                           1.8
+xsimd.xcg.x                                1.8
+xsimd.xcg.xn.x1                    6.51192e-09
+xsimd.l_s0_o                       7.11606e-09
+xsimd.l_s1_o                               1.8
+xsimd.l_s2_o                               1.8
+xsimd.l_s3_o                       7.11608e-09
+xsimd.l_s4_o                       7.11606e-09
+xsimd.l_s5_o                       7.11607e-09
+xsimd.l_s6_o                               1.8
+xsimd.l_s7_o                               1.8
+xsimd.l_cout0_o                            1.8
+xsimd.l_cout_o                     7.11606e-09
+vmode#branch                                 0
+vcin#branch                        1.73676e-11
+vb7#branch                                   0
+vb6#branch                                   0
+vb5#branch                                   0
+vb4#branch                                   0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va7#branch                                   0
+va6#branch                                   0
+va5#branch                                   0
+va4#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vdd#branch                        -1.42193e-09
+
+ Reference value :  3.47280e-10 Reference value :  7.71280e-10 Reference value :  1.09300e-09 Reference value :  1.41100e-09 Reference value :  1.80330e-09 Reference value :  2.12350e-09 Reference value :  2.44750e-09 Reference value :  2.83400e-09 Reference value :  3.13700e-09 Reference value :  3.57400e-09 Reference value :  3.89850e-09 Reference value :  4.21750e-09 Reference value :  4.58500e-09 Reference value :  4.91500e-09 Reference value :  5.24500e-09 Reference value :  5.57050e-09 Reference value :  5.89650e-09 Reference value :  6.27650e-09 Reference value :  6.61100e-09 Reference value :  6.93100e-09 Reference value :  7.23850e-09 Reference value :  7.54850e-09 Reference value :  7.89950e-09 Reference value :  8.25000e-09 Reference value :  8.57400e-09 Reference value :  8.91700e-09 Reference value :  9.20650e-09 Reference value :  9.47750e-09 Reference value :  9.87250e-09
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+
+No. of Data Rows : 9985
+iavg                =  -6.50388e-04 from=  9.01500e-10 to=  9.91650e-09
+pavg_mw = 1.170698e+00
+e_cycle_pj = 1.055384e+00
+
+The file "../plots/ngspice_svg/p2-power-simd0-sch.svg" has the Scalable Vector Graphics format.
+Note: Simulation executed from .control section 

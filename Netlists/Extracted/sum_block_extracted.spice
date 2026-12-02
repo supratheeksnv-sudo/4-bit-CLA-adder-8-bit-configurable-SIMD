@@ -1,0 +1,127 @@
+* extracted from sum_block.mag (Magic, SCN6M_DEEP lambda=0.09um), Supratheek-2025102064
+* devices renamed nfet->CMOSN pfet->CMOSP; units: lambda (use .option scale=0.09u)
+.subckt sum_block_extracted c0 c1b c2 c3 s0 s1 s2 s3 p0 pb0 p1 pb1 p2 pb2 p3 pb3 vdd gnd
+M1000 s0 pb0 c0 Gnd CMOSN w=6 l=2
++  ad=46 pd=28 as=30 ps=22
+M1001 s0/a_19_10# c0 s0 Gnd CMOSN w=8 l=2
++  ad=48 pd=28 as=0 ps=0
+M1002 s0/a_11_54# pb0 vdd vdd CMOSP w=19 l=2
++  ad=114 pd=50 as=380 ps=192
+M1003 s0 c0 s0/a_11_54# vdd CMOSP w=19 l=2
++  ad=101 pd=50 as=0 ps=0
+M1004 c0 p0 s0 vdd CMOSP w=6 l=2
++  ad=30 pd=22 as=0 ps=0
+M1005 gnd p0 s0/a_19_10# Gnd CMOSN w=8 l=2
++  ad=160 pd=104 as=0 ps=0
+M1006 s1 p1 c1b Gnd CMOSN w=6 l=2
++  ad=46 pd=28 as=30 ps=22
+M1007 s1/a_19_10# c1b s1 Gnd CMOSN w=8 l=2
++  ad=48 pd=28 as=0 ps=0
+M1008 s1/a_11_54# p1 vdd vdd CMOSP w=19 l=2
++  ad=114 pd=50 as=0 ps=0
+M1009 s1 c1b s1/a_11_54# vdd CMOSP w=19 l=2
++  ad=101 pd=50 as=0 ps=0
+M1010 c1b pb1 s1 vdd CMOSP w=6 l=2
++  ad=30 pd=22 as=0 ps=0
+M1011 gnd pb1 s1/a_19_10# Gnd CMOSN w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1012 s2 pb2 c2 Gnd CMOSN w=6 l=2
++  ad=46 pd=28 as=30 ps=22
+M1013 s2/a_19_10# c2 s2 Gnd CMOSN w=8 l=2
++  ad=48 pd=28 as=0 ps=0
+M1014 s2/a_11_54# pb2 vdd vdd CMOSP w=19 l=2
++  ad=114 pd=50 as=0 ps=0
+M1015 s2 c2 s2/a_11_54# vdd CMOSP w=19 l=2
++  ad=101 pd=50 as=0 ps=0
+M1016 c2 p2 s2 vdd CMOSP w=6 l=2
++  ad=30 pd=22 as=0 ps=0
+M1017 gnd p2 s2/a_19_10# Gnd CMOSN w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1018 s3 pb3 c3 Gnd CMOSN w=6 l=2
++  ad=46 pd=28 as=30 ps=22
+M1019 s3/a_19_10# c3 s3 Gnd CMOSN w=8 l=2
++  ad=48 pd=28 as=0 ps=0
+M1020 s3/a_11_54# pb3 vdd vdd CMOSP w=19 l=2
++  ad=114 pd=50 as=0 ps=0
+M1021 s3 c3 s3/a_11_54# vdd CMOSP w=19 l=2
++  ad=101 pd=50 as=0 ps=0
+M1022 c3 p3 s3 vdd CMOSP w=6 l=2
++  ad=30 pd=22 as=0 ps=0
+M1023 gnd p3 s3/a_19_10# Gnd CMOSN w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 vdd c1b 0.43fF
+C1 s1 vdd 0.21fF
+C2 pb2 vdd 0.32fF
+C3 c2 vdd 0.43fF
+C4 pb1 c1b 0.45fF
+C5 s1 pb1 0.20fF
+C6 p0 gnd 0.18fF
+C7 p2 vdd 0.19fF
+C8 pb0 p0 0.01fF
+C9 c3 gnd 0.04fF
+C10 p1 vdd 0.32fF
+C11 c0 gnd 0.09fF
+C12 vdd gnd 0.66fF
+C13 c0 pb0 0.39fF
+C14 pb0 vdd 0.32fF
+C15 c3 pb3 0.39fF
+C16 s1/a_19_10# pb1 0.01fF
+C17 p1 pb1 0.12fF
+C18 pb1 gnd 0.53fF
+C19 pb3 vdd 0.32fF
+C20 p0 s0/a_19_10# 0.01fF
+C21 p3 s3 0.25fF
+C22 c0 p0 0.35fF
+C23 s0 gnd 0.04fF
+C24 p0 vdd 0.19fF
+C25 c3 vdd 0.43fF
+C26 c0 vdd 0.43fF
+C27 p0 s0 0.25fF
+C28 s1 c1b 0.85fF
+C29 s2 c2 0.85fF
+C30 vdd pb1 0.19fF
+C31 p3 gnd 0.11fF
+C32 c0 s0 0.85fF
+C33 s2 p2 0.25fF
+C34 s0 vdd 0.14fF
+C35 pb2 c2 0.39fF
+C36 gnd s3 0.04fF
+C37 s2 gnd 0.04fF
+C38 p3 pb3 0.01fF
+C39 pb2 p2 0.01fF
+C40 p2 s2/a_19_10# 0.01fF
+C41 p1 c1b 0.45fF
+C42 c1b gnd 0.09fF
+C43 c2 p2 0.35fF
+C44 p1 s1 0.01fF
+C45 s1 gnd 0.04fF
+C46 pb2 gnd 0.07fF
+C47 c2 gnd 0.09fF
+C48 p3 c3 0.35fF
+C49 p3 vdd 0.19fF
+C50 p2 gnd 0.18fF
+C51 p3 s3/a_19_10# 0.01fF
+C52 c3 s3 0.85fF
+C53 p1 gnd 0.07fF
+C54 vdd s3 0.21fF
+C55 s2 vdd 0.21fF
+C56 pb0 gnd 0.07fF
+C57 vdd Gnd 51.77fF
+C58 s3 Gnd 0.61fF
+C59 p3 Gnd 1.16fF
+C60 c3 Gnd 0.47fF
+C61 pb3 Gnd 0.71fF
+C62 s2 Gnd 0.61fF
+C63 p2 Gnd 1.16fF
+C64 c2 Gnd 0.47fF
+C65 pb2 Gnd 0.71fF
+C66 s1 Gnd 0.49fF
+C67 pb1 Gnd 1.17fF
+C68 c1b Gnd 0.47fF
+C69 p1 Gnd 0.81fF
+C70 gnd Gnd 2.65fF
+C71 s0 Gnd 0.61fF
+C72 p0 Gnd 1.16fF
+C73 c0 Gnd 0.47fF
+C74 pb0 Gnd 0.71fF
+.ends sum_block_extracted

@@ -1,0 +1,65 @@
+Warning: can't find the initialization file spinit.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * supratheek-2025102064 : tspc d flip-flop functional test (post-layout)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+ck_s                                         0
+ck_m                                       1.8
+clk                                6.37517e-09
+d_s                                          0
+d_m                                        1.8
+d                                  5.26858e-09
+xdut.y                                     1.8
+xdut.qb                                0.65034
+q                                      1.67965
+xdut.x                                     1.8
+ql                                 1.39978e-07
+ql2                                1.39978e-07
+ql3                                1.39978e-07
+ql4                                1.39978e-07
+vd#branch                                    0
+vck#branch                                   0
+vdd#branch                        -7.26016e-05
+
+ Reference value :  4.07850e-09 Reference value :  8.35650e-09
+No. of Data Rows : 10664
+tcq_lh              =  1.29854e-10 targ=  1.77831e-09 trig=  1.64846e-09
+
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+tcq_hl              =  1.44815e-10 targ=  3.79456e-09 trig=  3.64975e-09
+
+The file "../plots/ngspice_svg/q5-dff-post.svg" has the Scalable Vector Graphics format.
+Note: Simulation executed from .control section 

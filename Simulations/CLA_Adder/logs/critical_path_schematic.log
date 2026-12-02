@@ -1,0 +1,165 @@
+Warning: can't find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * supratheek-2025102064 : critical-path test: a=1111 b=0000, c0 0->1 at 1 ns and 1->0 at 3 ns (schematic)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a0_s                                       1.8
+a0_m                               5.60727e-09
+a0                                         1.8
+b0_s                                         0
+b0_m                                       1.8
+b0                                 5.26858e-09
+a1_s                                       1.8
+a1_m                               5.60727e-09
+a1                                         1.8
+b1_s                                         0
+b1_m                                       1.8
+b1                                 5.26858e-09
+a2_s                                       1.8
+a2_m                               5.60727e-09
+a2                                         1.8
+b2_s                                         0
+b2_m                                       1.8
+b2                                 5.26858e-09
+a3_s                                       1.8
+a3_m                               5.60727e-09
+a3                                         1.8
+b3_s                                         0
+b3_m                                       1.8
+b3                                 5.26858e-09
+ci_s                                         0
+ci_m                                       1.8
+c0                                 9.78976e-09
+xcla.gb0                                   1.8
+xcla.xgb0.x1                       1.18125e-08
+xcla.xtb0.x1                          0.431265
+xcla.tb0                           8.10455e-09
+xcla.p0                                    1.8
+xcla.xp0.x1                            1.41806
+xcla.xp0.x2                                1.8
+xcla.pb0                           1.45548e-08
+xcla.xpb0.x1                               1.8
+xcla.xpb0.x2                       7.27739e-09
+xcla.gb1                                   1.8
+xcla.xgb1.x1                       1.18125e-08
+xcla.xtb1.x1                          0.431265
+xcla.tb1                           8.10455e-09
+xcla.p1                                    1.8
+xcla.xp1.x1                            1.41806
+xcla.xp1.x2                                1.8
+xcla.pb1                           1.45548e-08
+xcla.xpb1.x1                               1.8
+xcla.xpb1.x2                       7.27739e-09
+xcla.gb2                                   1.8
+xcla.xgb2.x1                       1.18125e-08
+xcla.xtb2.x1                          0.431265
+xcla.tb2                           8.10455e-09
+xcla.p2                                    1.8
+xcla.xp2.x1                            1.41806
+xcla.xp2.x2                                1.8
+xcla.pb2                           1.45548e-08
+xcla.xpb2.x1                               1.8
+xcla.xpb2.x2                       7.27739e-09
+xcla.gb3                                   1.8
+xcla.xgb3.x1                       1.18125e-08
+xcla.xtb3.x1                          0.431265
+xcla.tb3                           8.10455e-09
+xcla.p3                                    1.8
+xcla.xp3.x1                            1.41806
+xcla.xp3.x2                                1.8
+xcla.pb3                           2.36448e-08
+xcla.xpb3.x1                               1.8
+xcla.xpb3.x2                       1.18224e-08
+xcla.c1b                                   1.8
+xcla.xc1_0.xa                          1.41591
+xcla.xc1_0.xb                      6.66767e-09
+xcla.xc1_0.ya                              1.8
+xcla.xc1_0.yb                              1.8
+xcla.xc1_1.xa                          1.41591
+xcla.xc1_1.xb                      6.66767e-09
+xcla.xc1_1.ya                              1.8
+xcla.xc1_1.yb                              1.8
+xcla.c2                            3.97133e-08
+xcla.xc2.x1                                1.8
+xcla.xc2.x2                        1.98567e-08
+xcla.c3                             6.9682e-08
+xcla.xc3_0.x1                      2.32273e-08
+xcla.xc3_0.x2                      4.64546e-08
+xcla.xc3_0.x4                              1.8
+xcla.xc3_0.x5                              1.8
+xcla.xc3_1.x1                      2.32273e-08
+xcla.xc3_1.x2                      4.64546e-08
+xcla.xc3_1.x4                              1.8
+xcla.xc3_1.x5                              1.8
+cout                               1.00706e-07
+xcla.xc4.na                        2.51764e-08
+xcla.xc4.nb                        5.03529e-08
+xcla.xc4.nc                        7.55293e-08
+xcla.xc4.pa                                1.8
+xcla.xc4.pb                                1.8
+xcla.xc4.pc                                1.8
+s0                                         1.8
+xcla.xs0.xp                                1.8
+xcla.xs0.xn                        9.11628e-09
+s1                                         1.8
+xcla.xs1.xp                            1.80003
+xcla.xs1.xn                             1.4158
+s2                                         1.8
+xcla.xs2.xp                                1.8
+xcla.xs2.xn                        9.11629e-09
+s3                                         1.8
+xcla.xs3.xp                                1.8
+xcla.xs3.xn                        8.06593e-09
+s0_l                               7.11606e-09
+s1_l                               7.11607e-09
+s2_l                               7.11606e-09
+s3_l                               7.11606e-09
+cout_l                                     1.8
+s0_ff                              7.11606e-09
+s1_ff                              7.11607e-09
+s2_ff                              7.11606e-09
+s3_ff                              7.11606e-09
+cout_ff                                    1.8
+vci#branch                                   0
+vb3#branch                                   0
+va3#branch                                   0
+vb2#branch                                   0
+va2#branch                                   0
+vb1#branch                                   0
+va1#branch                                   0
+vb0#branch                                   0
+va0#branch                                   0
+vdd#branch                        -1.13188e-09
+
+ Reference value :  4.76280e-10 Reference value :  1.12150e-09 Reference value :  1.64150e-09 Reference value :  2.38350e-09 Reference value :  3.05550e-09 Reference value :  3.57950e-09 Reference value :  4.28750e-09
+No. of Data Rows : 5020
+tphl_s0             =  9.16178e-11 targ=  1.19470e-09 trig=  1.10308e-09
+tplh_s0             =  1.10718e-10 targ=  3.21680e-09 trig=  3.10608e-09
+tphl_s1             =  1.49328e-10 targ=  1.25241e-09 trig=  1.10308e-09
+tplh_s1             =  2.01458e-10 targ=  3.30754e-09 trig=  3.10608e-09
+tphl_s2             =  2.93766e-10 targ=  1.39685e-09 trig=  1.10308e-09
+tplh_s2             =  3.30487e-10 targ=  3.43657e-09 trig=  3.10608e-09
+tphl_s3             =  3.27233e-10 targ=  1.43031e-09 trig=  1.10308e-09
+tplh_s3             =  3.46837e-10 targ=  3.45292e-09 trig=  3.10608e-09
+tplh_c4             =  3.10567e-10 targ=  1.41365e-09 trig=  1.10308e-09
+
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+tphl_c4             =  3.29206e-10 targ=  3.43528e-09 trig=  3.10608e-09
+tpd_vec = 3.468369e-10
+
+The file "../plots/ngspice_svg/q9-critical-sch.svg" has the Scalable Vector Graphics format.
+Note: Simulation executed from .control section 

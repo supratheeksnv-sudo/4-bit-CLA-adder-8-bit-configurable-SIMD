@@ -1,0 +1,49 @@
+Warning: can't find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * supratheek-2025102064 : tspc d flip-flop functional test
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+ck_s                                         0
+ck_m                                       1.8
+clk                                6.37517e-09
+d_s                                          0
+d_m                                        1.8
+d                                  5.26858e-09
+xdut.n1                                    1.8
+xdut.x                                     1.8
+xdut.y                                     1.8
+xdut.n2                                1.41638
+xdut.qb                               0.650341
+xdut.n3                            3.43083e-09
+q                                      1.72342
+ql                                 4.52919e-08
+ql2                                4.52919e-08
+ql3                                4.52919e-08
+ql4                                4.52919e-08
+vd#branch                                    0
+vck#branch                                   0
+vdd#branch                         -4.8535e-05
+
+ Reference value :  3.74650e-09 Reference value :  7.54950e-09
+No. of Data Rows : 10664
+tcq_lh              =  1.27299e-10 targ=  1.77432e-09 trig=  1.64702e-09
+
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+tcq_hl              =  1.37061e-10 targ=  3.78547e-09 trig=  3.64841e-09
+
+The file "../plots/ngspice_svg/q3-dff.svg" has the Scalable Vector Graphics format.
+Note: Simulation executed from .control section 

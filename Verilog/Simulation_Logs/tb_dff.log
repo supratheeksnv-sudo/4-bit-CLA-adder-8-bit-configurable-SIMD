@@ -1,0 +1,13 @@
+edge 1 at t=0.5 ns: D = 0  ->  Q = 0
+edge 2 at t=1.5 ns: D = 1  ->  Q = 1
+edge 3 at t=2.5 ns: D = 1  ->  Q = 1
+edge 4 at t=3.5 ns: D = 0  ->  Q = 0
+edge 5 at t=4.5 ns: D = 1  ->  Q = 1
+edge 6 at t=5.5 ns: D = 0  ->  Q = 0
+edge 7 at t=6.5 ns: D = 0  ->  Q = 0
+edge 8 at t=7.5 ns: D = 1  ->  Q = 1
+edge 9 at t=8.5 ns: D = 1  ->  Q = 1
+edge 10 at t=9.5 ns: D = 0  ->  Q = 0
+DFF test: 10 rising edges checked, errors = 0
+DFF PASSED
+../../Testbenches/tb_dff.v:51: $finish called at 10500 (1ps)

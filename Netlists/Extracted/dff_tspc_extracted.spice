@@ -1,0 +1,51 @@
+* extracted from dff_tspc.mag (Magic, SCN6M_DEEP lambda=0.09um), Supratheek-2025102064
+* devices renamed nfet->CMOSN pfet->CMOSP; units: lambda (use .option scale=0.09u)
+.subckt dff_tspc_extracted d clk q vdd gnd
+M1000 a_51_10# y gnd Gnd CMOSN w=14 l=2
++  ad=84 pd=40 as=234 ps=120
+M1001 vdd clk y vdd CMOSP w=8 l=2
++  ad=418 pd=196 as=40 ps=26
+M1002 qb y vdd vdd CMOSP w=23 l=2
++  ad=115 pd=56 as=0 ps=0
+M1003 q qb gnd Gnd CMOSN w=20 l=2
++  ad=100 pd=50 as=0 ps=0
+M1004 a_35_10# x y Gnd CMOSN w=20 l=2
++  ad=120 pd=52 as=100 ps=50
+M1005 x d gnd Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1006 a_11_88# d vdd vdd CMOSP w=32 l=2
++  ad=192 pd=76 as=0 ps=0
+M1007 qb clk a_51_10# Gnd CMOSN w=14 l=2
++  ad=70 pd=38 as=0 ps=0
+M1008 q qb vdd vdd CMOSP w=27 l=2
++  ad=135 pd=64 as=0 ps=0
+M1009 x clk a_11_88# vdd CMOSP w=32 l=2
++  ad=160 pd=74 as=0 ps=0
+M1010 gnd clk a_35_10# Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 a_35_10# y 0.02fF
+C1 x gnd 0.08fF
+C2 x d 0.03fF
+C3 d clk 0.07fF
+C4 vdd x 0.49fF
+C5 vdd clk 0.89fF
+C6 gnd qb 0.25fF
+C7 x y 0.06fF
+C8 clk y 1.02fF
+C9 vdd qb 1.11fF
+C10 vdd d 0.40fF
+C11 q gnd 0.25fF
+C12 gnd y 0.15fF
+C13 q qb 0.05fF
+C14 x clk 0.35fF
+C15 vdd q 0.59fF
+C16 vdd y 1.03fF
+C17 gnd Gnd 0.29fF
+C18 q Gnd 0.06fF
+C19 x Gnd 0.21fF
+C20 qb Gnd 0.28fF
+C21 y Gnd 0.33fF
+C22 clk Gnd 0.24fF
+C23 d Gnd 0.20fF
+C24 vdd Gnd 8.87fF
+.ends dff_tspc_extracted

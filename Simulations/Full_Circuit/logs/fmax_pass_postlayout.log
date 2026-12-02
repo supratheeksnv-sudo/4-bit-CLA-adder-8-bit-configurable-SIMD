@@ -1,0 +1,450 @@
+Warning: can't find the initialization file spinit.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * supratheek-2025102064 : q10 post-layout complete circuit at its measured f_max: t = 824.6 ps (1.213 ghz) -> expect 0 wrong bits
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdrv                                       1.8
+xchip.clk_b                                1.8
+clk_in                                       0
+xchip.lq_q_s0/y                    3.74311e-08
+q_s0                                   1.72815
+s0                                     1.79915
+xchip.adder/pb0                            1.8
+c0                                     1.79915
+xchip.adder/p0                     2.36325e-08
+s1                                         1.8
+xchip.adder/p1                     2.36325e-08
+xchip.adder/c1b                    6.34784e-09
+xchip.adder/pb1                            1.8
+s2                                         1.8
+xchip.adder/pb2                            1.8
+xchip.adder/c2                             1.8
+xchip.adder/p2                     2.36325e-08
+s3                                         1.8
+xchip.adder/pb3                            1.8
+xchip.adder/c3                             1.8
+xchip.adder/p3                     2.14524e-07
+xchip.adder/l_s1/y                 7.78692e-09
+xchip.adder/l_s0/y                   7.936e-09
+xchip.adder/l_s2/y                 7.78692e-09
+xchip.adder/l_s3/y                 7.78692e-09
+xchip.adder/l_cout/y               7.78691e-09
+cout                                       1.8
+xchip.adder/tb1                    1.71333e-09
+xchip.adder/tb2                    1.71332e-09
+xchip.adder/gb1                    2.00778e-08
+xchip.adder/gb2                    2.00778e-08
+a0                                     1.79915
+b0                                     1.79915
+xchip.adder/gb3                    1.85413e-07
+xchip.adder/tb3                    5.07556e-09
+xchip.adder/pg/tb0                 1.71331e-09
+a1                                     1.79915
+b1                                     1.79915
+a2                                     1.79915
+b2                                     1.79915
+a3                                     1.67964
+b3                                     1.79915
+xchip.adder/pg/gb0                 2.00778e-08
+xchip.lq_q_s1/y                    3.95978e-08
+q_s1                                   1.72815
+xchip.lq_q_s3/y                    3.95978e-08
+q_s3                                   1.72815
+xchip.lq_q_s2/y                    3.95978e-08
+q_s2                                   1.72815
+xchip.ffo_cout/y                           1.8
+clk                                6.69925e-09
+xchip.ffo_cout/qb                     0.642213
+q_cout                                 1.72815
+xchip.ffo_cout/x                   2.40775e-08
+xchip.ffo_s0/y                             1.8
+xchip.ffo_s0/qb                       0.642213
+xchip.ffo_s0/x                     2.44487e-08
+xchip.ffo_s1/y                             1.8
+xchip.ffo_s1/qb                       0.642213
+xchip.ffo_s1/x                     2.40775e-08
+xchip.ffo_s2/y                             1.8
+xchip.ffo_s2/qb                       0.642213
+xchip.ffo_s2/x                     2.40775e-08
+xchip.ffo_s3/y                             1.8
+xchip.ffo_s3/qb                       0.642213
+xchip.ffo_s3/x                     2.40775e-08
+xchip.lq_q_cout/y                  4.37145e-08
+xchip.ffc0/y                               1.8
+xchip.ffc0/qb                         0.378789
+xchip.ffc0/x                               1.8
+inc0                               6.49778e-09
+xchip.ffb0/y                               1.8
+xchip.ffb0/qb                         0.378789
+xchip.ffb0/x                               1.8
+inb0                               6.63307e-09
+xchip.ffa0/y                               1.8
+xchip.ffa0/qb                         0.378788
+xchip.ffa0/x                       2.34388e-08
+ina0                                       1.8
+xchip.ffb1/y                               1.8
+xchip.ffb1/qb                         0.378789
+xchip.ffb1/x                               1.8
+inb1                               6.63307e-09
+xchip.ffb2/y                               1.8
+xchip.ffb2/qb                         0.378789
+xchip.ffb2/x                               1.8
+inb2                               6.63307e-09
+xchip.ffa1/y                               1.8
+xchip.ffa1/qb                         0.378788
+xchip.ffa1/x                       2.34388e-08
+ina1                                       1.8
+xchip.ffb3/y                               1.8
+xchip.ffb3/qb                         0.378789
+xchip.ffb3/x                               1.8
+inb3                               6.63307e-09
+xchip.ffa2/y                               1.8
+xchip.ffa2/qb                         0.378788
+xchip.ffa2/x                       2.34388e-08
+ina2                                       1.8
+xchip.ffa3/y                               1.8
+xchip.ffa3/qb                         0.650341
+xchip.ffa3/x                        1.8728e-08
+ina3                                       1.8
+ina0_s                                     1.8
+ina0_m                             7.11605e-09
+inb0_s                                       0
+inb0_m                                     1.8
+ina1_s                                     1.8
+ina1_m                             7.11605e-09
+inb1_s                                       0
+inb1_m                                     1.8
+ina2_s                                     1.8
+ina2_m                             7.11605e-09
+inb2_s                                       0
+inb2_m                                     1.8
+ina3_s                                     1.8
+ina3_m                             7.11605e-09
+inb3_s                                       0
+inb3_m                                     1.8
+inc0_s                                       0
+inc0_m                                     1.8
+vinc0#branch                                 0
+vinb3#branch                                 0
+vina3#branch                                 0
+vinb2#branch                                 0
+vina2#branch                                 0
+vinb1#branch                                 0
+vina1#branch                                 0
+vinb0#branch                                 0
+vina0#branch                                 0
+vclk#branch                                  0
+vdrv#branch                                  0
+vdd#branch                        -0.000310378
+
+ Reference value :  9.30609e-10 Reference value :  2.00722e-09 Reference value :  2.94413e-09 Reference value :  3.85674e-09 Reference value :  4.82135e-09 Reference value :  5.83426e-09 Reference value :  6.83087e-09 Reference value :  7.78348e-09 Reference value :  8.69240e-09 Reference value :  9.58900e-09 Reference value :  1.05496e-08 Reference value :  1.14542e-08 Reference value :  1.23660e-08 Reference value :  1.33277e-08 Reference value :  1.42924e-08 Reference value :  1.51930e-08 Reference value :  1.61299e-08 Reference value :  1.70545e-08 Reference value :  1.80151e-08 Reference value :  1.88197e-08 Reference value :  1.97843e-08 Reference value :  2.07772e-08 Reference value :  2.17378e-08 Reference value :  2.26845e-08 Reference value :  2.35834e-08 Reference value :  2.45520e-08 Reference value :  2.55326e-08 Reference value :  2.64575e-08 Reference value :  2.74781e-08 Reference value :  2.84307e-08 Reference value :  2.93796e-08 Reference value :  3.03122e-08 Reference value :  3.13128e-08 Reference value :  3.23098e-08 Reference value :  3.32944e-08 Reference value :  3.42441e-08 Reference value :  3.52479e-08 Reference value :  3.62828e-08
+No. of Data Rows : 9828
+q_s0_0              =  1.79948e+00
+q_s1_0              =  1.79951e+00
+q_s2_0              =  1.79943e+00
+q_s3_0              =  1.79943e+00
+q_cout_0            =  7.40873e-05
+q_s0_1              =  8.17913e-05
+q_s1_1              =  8.23824e-05
+q_s2_1              =  8.21288e-05
+q_s3_1              =  8.20119e-05
+q_cout_1            =  1.79968e+00
+q_s0_2              =  8.08770e-05
+q_s1_2              =  8.38773e-05
+q_s2_2              =  8.38780e-05
+q_s3_2              =  8.38790e-05
+q_cout_2            =  1.79946e+00
+q_s0_3              =  1.79962e+00
+q_s1_3              =  8.20366e-05
+q_s2_3              =  8.20410e-05
+q_s3_3              =  8.20411e-05
+q_cout_3            =  1.79946e+00
+q_s0_4              =  8.11613e-05
+q_s1_4              =  6.98162e-05
+q_s2_4              =  8.19833e-05
+q_s3_4              =  8.19512e-05
+q_cout_4            =  1.79943e+00
+q_s0_5              =  1.79964e+00
+q_s1_5              =  1.79964e+00
+q_s2_5              =  1.79969e+00
+q_s3_5              =  1.79972e+00
+q_cout_5            =  8.26155e-05
+q_s0_6              =  8.30531e-05
+q_s1_6              =  7.34283e-05
+q_s2_6              =  8.42486e-05
+q_s3_6              =  8.89759e-05
+q_cout_6            =  1.73618e+00
+q_s0_7              =  1.79971e+00
+q_s1_7              =  1.79968e+00
+q_s2_7              =  1.79969e+00
+q_s3_7              =  1.79970e+00
+q_cout_7            =  7.64261e-05
+q_s0_8              =  7.79749e-05
+q_s1_8              =  7.95814e-05
+q_s2_8              =  7.89449e-05
+q_s3_8              =  7.88800e-05
+q_cout_8            =  1.79971e+00
+q_s0_9              =  8.13026e-05
+q_s1_9              =  6.21910e-05
+q_s2_9              =  7.21712e-05
+q_s3_9              =  7.52065e-05
+q_cout_9            =  1.79954e+00
+q_s0_10             =  1.79975e+00
+q_s1_10             =  1.79966e+00
+q_s2_10             =  1.79964e+00
+q_s3_10             =  1.79964e+00
+q_cout_10           =  1.79943e+00
+q_s0_11             =  7.22009e-05
+q_s1_11             =  5.99820e-05
+q_s2_11             =  5.00592e-05
+q_s3_11             =  5.00091e-05
+q_cout_11           =  7.75117e-05
+q_s0_12             =  1.79970e+00
+q_s1_12             =  1.79972e+00
+q_s2_12             =  1.79962e+00
+q_s3_12             =  1.79962e+00
+q_cout_12           =  7.66848e-05
+q_s0_13             =  8.54232e-05
+q_s1_13             =  8.49253e-05
+q_s2_13             =  8.47390e-05
+q_s3_13             =  8.46220e-05
+q_cout_13           =  1.79973e+00
+q_s0_14             =  1.25247e-04
+q_s1_14             =  7.78871e-05
+q_s2_14             =  8.78812e-05
+q_s3_14             =  8.68976e-05
+q_cout_14           =  1.79947e+00
+q_s0_15             =  1.79947e+00
+q_s1_15             =  1.79955e+00
+q_s2_15             =  1.79958e+00
+q_s3_15             =  1.79960e+00
+q_cout_15           =  7.98195e-05
+q_s0_16             =  1.79950e+00
+q_s1_16             =  1.79962e+00
+q_s2_16             =  7.74657e-05
+q_s3_16             =  7.86049e-05
+q_cout_16           =  7.72041e-05
+q_s0_17             =  1.79948e+00
+q_s1_17             =  6.37137e-05
+q_s2_17             =  7.99842e-05
+q_s3_17             =  8.37035e-05
+q_cout_17           =  1.79966e+00
+q_s0_18             =  8.35234e-05
+q_s1_18             =  1.79966e+00
+q_s2_18             =  1.79957e+00
+q_s3_18             =  1.79958e+00
+q_cout_18           =  7.04346e-05
+q_s0_19             =  1.79962e+00
+q_s1_19             =  1.79961e+00
+q_s2_19             =  8.05482e-05
+q_s3_19             =  7.70367e-05
+q_cout_19           =  1.79971e+00
+q_s0_20             =  7.96610e-05
+q_s1_20             =  1.79937e+00
+q_s2_20             =  7.93759e-05
+q_s3_20             =  1.79960e+00
+q_cout_20           =  1.79936e+00
+q_s0_21             =  8.12463e-05
+q_s1_21             =  1.79946e+00
+q_s2_21             =  7.52687e-05
+q_s3_21             =  7.96017e-05
+q_cout_21           =  6.57981e-05
+q_s0_22             =  1.79960e+00
+q_s1_22             =  7.84672e-05
+q_s2_22             =  7.59153e-05
+q_s3_22             =  1.79967e+00
+q_cout_22           =  1.79960e+00
+q_s0_23             =  8.11701e-05
+q_s1_23    
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+         =  1.79966e+00
+q_s2_23             =  6.51359e-05
+q_s3_23             =  8.06314e-05
+q_cout_23           =  1.79946e+00
+q_s0_24             =  8.01615e-05
+q_s1_24             =  1.79945e+00
+q_s2_24             =  1.79963e+00
+q_s3_24             =  1.79968e+00
+q_cout_24           =  8.21070e-05
+q_s0_25             =  1.79948e+00
+q_s1_25             =  1.79935e+00
+q_s2_25             =  1.79935e+00
+q_s3_25             =  1.79935e+00
+q_cout_25           =  7.78364e-05
+q_s0_26             =  1.79943e+00
+q_s1_26             =  1.79946e+00
+q_s2_26             =  1.79938e+00
+q_s3_26             =  1.79938e+00
+q_cout_26           =  4.40839e-05
+q_s0_27             =  7.36730e-05
+q_s1_27             =  5.25149e-05
+q_s2_27             =  1.79941e+00
+q_s3_27             =  1.79941e+00
+q_cout_27           =  1.79959e+00
+q_s0_28             =  1.79950e+00
+q_s1_28             =  1.79953e+00
+q_s2_28             =  1.79934e+00
+q_s3_28             =  7.26816e-05
+q_cout_28           =  1.79934e+00
+q_s0_29             =  7.08594e-05
+q_s1_29             =  1.79939e+00
+q_s2_29             =  6.05059e-05
+q_s3_29             =  7.59480e-05
+q_cout_29           =  1.79939e+00
+q_s0_30             =  1.79956e+00
+q_s1_30             =  1.79940e+00
+q_s2_30             =  1.79958e+00
+q_s3_30             =  6.75587e-05
+q_cout_30           =  1.79940e+00
+q_s0_31             =  1.79929e+00
+q_s1_31             =  1.79936e+00
+q_s2_31             =  7.80886e-05
+q_s3_31             =  1.79957e+00
+q_cout_31           =  1.79936e+00
+q_s0_32             =  7.55969e-05
+q_s1_32             =  1.79946e+00
+q_s2_32             =  6.48875e-05
+q_s3_32             =  1.79946e+00
+q_cout_32           =  1.79946e+00
+q_s0_33             =  1.79957e+00
+q_s1_33             =  1.79941e+00
+q_s2_33             =  1.79961e+00
+q_s3_33             =  8.14862e-05
+q_cout_33           =  1.79940e+00
+q_s0_34             =  7.57176e-05
+q_s1_34             =  1.79942e+00
+q_s2_34             =  1.79942e+00
+q_s3_34             =  1.79972e+00
+q_cout_34           =  7.40687e-05
+q_s0_35             =  1.79957e+00
+q_s1_35             =  1.79942e+00
+q_s2_35             =  7.99676e-05
+q_s3_35             =  7.42648e-05
+q_cout_35           =  1.79966e+00
+q_s0_36             =  8.33596e-05
+q_s1_36             =  5.87190e-05
+q_s2_36             =  8.12710e-05
+q_s3_36             =  8.34727e-05
+q_cout_36           =  1.79949e+00
+q_s0_37             =  1.19655e-04
+q_s1_37             =  1.79973e+00
+q_s2_37             =  1.79972e+00
+q_s3_37             =  1.79970e+00
+q_cout_37           =  8.32141e-05
+q_s0_38             =  7.03410e-05
+q_s1_38             =  1.79954e+00
+q_s2_38             =  1.79945e+00
+q_s3_38             =  8.07865e-05
+q_cout_38           =  8.04055e-05
+q_s0_39             =  1.79959e+00
+q_s1_39             =  1.79956e+00
+q_s2_39             =  8.36473e-05
+q_s3_39             =  8.32902e-05
+q_cout_39           =  8.33053e-05
+40 vectors checked, wrong output bits = 0
+nerr = 0.000000e+00
+
+The file "../plots/ngspice_svg/q10-fmax-pass-post-inputs.svg" has the Scalable Vector Graphics format.
+
+The file "../plots/ngspice_svg/q10-fmax-pass-post-outputs.svg" has the Scalable Vector Graphics format.
+Note: Simulation executed from .control section 

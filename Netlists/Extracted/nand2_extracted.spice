@@ -1,0 +1,22 @@
+.subckt nand2_extracted a b y vdd gnd
+M1000 y a vdd vdd CMOSP w=11 l=2
++  ad=66 pd=34 as=110 ps=64
+M1001 vdd b y vdd CMOSP w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1002 a_11_10# a gnd Gnd CMOSN w=10 l=2
++  ad=60 pd=32 as=50 ps=30
+M1003 y b a_11_10# Gnd CMOSN w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+C0 y vdd 0.35fF
+C1 vdd a 0.13fF
+C2 vdd b 0.13fF
+C3 y gnd 0.04fF
+C4 y a 0.14fF
+C5 y b 0.33fF
+C6 b a 0.14fF
+C7 gnd Gnd 0.09fF
+C8 y Gnd 0.08fF
+C9 b Gnd 0.20fF
+C10 a Gnd 0.23fF
+C11 vdd Gnd 1.41fF
+.ends nand2_extracted

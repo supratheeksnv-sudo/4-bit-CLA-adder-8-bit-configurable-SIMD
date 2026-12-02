@@ -1,0 +1,594 @@
+Warning: can't find the initialization file spinit.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * supratheek-2025102064 : part ii functional test of the simd adder in both modes and of the baseline adder (post-layout), 20 vectors, 2 ns each
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a0_s                                       1.8
+a0_m                               6.12276e-09
+a0                                         1.8
+a1_s                                       1.8
+a1_m                               6.12276e-09
+a1                                         1.8
+a2_s                                       1.8
+a2_m                               6.12276e-09
+a2                                         1.8
+a3_s                                       1.8
+a3_m                               6.12276e-09
+a3                                         1.8
+a4_s                                       1.8
+a4_m                               6.12276e-09
+a4                                         1.8
+a5_s                                       1.8
+a5_m                               6.12276e-09
+a5                                         1.8
+a6_s                                       1.8
+a6_m                               6.12276e-09
+a6                                         1.8
+a7_s                                       1.8
+a7_m                               6.12276e-09
+a7                                         1.8
+b0_s                                         0
+b0_m                                       1.8
+b0                                 5.70606e-09
+b1_s                                         0
+b1_m                                       1.8
+b1                                 5.70606e-09
+b2_s                                         0
+b2_m                                       1.8
+b2                                 5.70606e-09
+b3_s                                         0
+b3_m                                       1.8
+b3                                 5.70606e-09
+b4_s                                         0
+b4_m                                       1.8
+b4                                 5.70606e-09
+b5_s                                         0
+b5_m                                       1.8
+b5                                 5.70606e-09
+b6_s                                         0
+b6_m                                       1.8
+b6                                 5.70606e-09
+b7_s                                         0
+b7_m                                       1.8
+b7                                 5.70606e-09
+cin_s                                      1.8
+cin_m                              6.12276e-09
+cin                                        1.8
+mode                                         0
+xsimd.cg/mode_b                            1.8
+xsimd.cg/x                         1.59747e-08
+xsimd.cout0                                1.8
+xsimd.cin1                                 1.8
+s0                                 3.67695e-08
+xsimd.cla0/pb0                     1.65541e-08
+xsimd.cla0/p0                              1.8
+s1                                 3.77407e-08
+xsimd.cla0/p1                              1.8
+xsimd.cla0/c1b                     2.51108e-08
+xsimd.cla0/pb1                     1.65541e-08
+s2                                 3.67696e-08
+xsimd.cla0/pb2                     1.65541e-08
+xsimd.cla0/c2                              1.8
+xsimd.cla0/p2                              1.8
+s3                                 3.67696e-08
+xsimd.cla0/pb3                     1.65541e-08
+xsimd.cla0/c3                              1.8
+xsimd.cla0/p3                              1.8
+xsimd.cla0/l_s1/y                          1.8
+xsimd.cla0/l_s0/y                          1.8
+xsimd.cla0/l_s2/y                          1.8
+xsimd.cla0/l_s3/y                          1.8
+xsimd.cla0/l_cout/y                6.63283e-09
+xsimd.cla0/tb1                     9.20093e-09
+xsimd.cla0/tb2                     9.20093e-09
+xsimd.cla0/gb1                             1.8
+xsimd.cla0/gb2                             1.8
+xsimd.cla0/gb3                             1.8
+xsimd.cla0/tb3                     9.20093e-09
+xsimd.cla0/pg/tb0                  9.20092e-09
+xsimd.cla0/pg/gb0                          1.8
+s4                                 3.67695e-08
+xsimd.cla1/pb0                     1.65541e-08
+xsimd.cla1/p0                              1.8
+s5                                 3.77407e-08
+xsimd.cla1/p1                              1.8
+xsimd.cla1/c1b                     2.51108e-08
+xsimd.cla1/pb1                     1.65541e-08
+s6                                 3.67696e-08
+xsimd.cla1/pb2                     1.65541e-08
+xsimd.cla1/c2                              1.8
+xsimd.cla1/p2                              1.8
+s7                                 3.67696e-08
+xsimd.cla1/pb3                     1.65541e-08
+xsimd.cla1/c3                              1.8
+xsimd.cla1/p3                              1.8
+xsimd.cla1/l_s1/y                          1.8
+xsimd.cla1/l_s0/y                          1.8
+xsimd.cla1/l_s2/y                          1.8
+xsimd.cla1/l_s3/y                          1.8
+xsimd.cla1/l_cout/y                6.63283e-09
+cout                                       1.8
+xsimd.cla1/tb1                     9.20093e-09
+xsimd.cla1/tb2                     9.20093e-09
+xsimd.cla1/gb1                             1.8
+xsimd.cla1/gb2                             1.8
+xsimd.cla1/gb3                             1.8
+xsimd.cla1/tb3                     9.20093e-09
+xsimd.cla1/pg/tb0                  9.20093e-09
+xsimd.cla1/pg/gb0                          1.8
+s0_b                               3.67695e-08
+xbase_b.cla0/pb0                   1.65541e-08
+xbase_b.cla0/p0                            1.8
+s1_b                               3.77407e-08
+xbase_b.cla0/p1                            1.8
+xbase_b.cla0/c1b                   2.51108e-08
+xbase_b.cla0/pb1                   1.65541e-08
+s2_b                               3.67696e-08
+xbase_b.cla0/pb2                   1.65541e-08
+xbase_b.cla0/c2                            1.8
+xbase_b.cla0/p2                            1.8
+s3_b                               3.67696e-08
+xbase_b.cla0/pb3                   1.65541e-08
+xbase_b.cla0/c3                            1.8
+xbase_b.cla0/p3                            1.8
+xbase_b.cla0/l_s1/y                        1.8
+xbase_b.cla0/l_s0/y                        1.8
+xbase_b.cla0/l_s2/y                        1.8
+xbase_b.cla0/l_s3/y                        1.8
+xbase_b.cla0/l_cout/y              6.63284e-09
+xbase_b.cout0                              1.8
+xbase_b.cla0/tb1                   9.20093e-09
+xbase_b.cla0/tb2                   9.20093e-09
+xbase_b.cla0/gb1                           1.8
+xbase_b.cla0/gb2                           1.8
+xbase_b.cla0/gb3                           1.8
+xbase_b.cla0/tb3                   9.20093e-09
+xbase_b.cla0/pg/tb0                9.20093e-09
+xbase_b.cla0/pg/gb0                        1.8
+s4_b                               3.67696e-08
+xbase_b.cla1/pb0                   2.50719e-08
+xbase_b.cla1/p0                            1.8
+s5_b                               3.97315e-08
+xbase_b.cla1/p1                            1.8
+xbase_b.cla1/c1b                   2.71016e-08
+xbase_b.cla1/pb1                   2.50719e-08
+s6_b                               3.67696e-08
+xbase_b.cla1/pb2                   2.50719e-08
+xbase_b.cla1/c2                            1.8
+xbase_b.cla1/p2                            1.8
+s7_b                               4.07831e-08
+xbase_b.cla1/pb3                   2.14671e-08
+xbase_b.cla1/c3                            1.8
+xbase_b.cla1/p3                            1.8
+xbase_b.cla1/l_s1/y                        1.8
+xbase_b.cla1/l_s0/y                        1.8
+xbase_b.cla1/l_s2/y                        1.8
+xbase_b.cla1/l_s3/y                        1.8
+xbase_b.cla1/l_cout/y              7.78695e-09
+cout_b                                     1.8
+xbase_b.cla1/tb1                   9.47279e-09
+xbase_b.cla1/tb2                   9.47278e-09
+xbase_b.cla1/gb1                           1.8
+xbase_b.cla1/gb2                           1.8
+xbase_b.cla1/gb3                           1.8
+xbase_b.cla1/tb3                   9.47279e-09
+xbase_b.cla1/pg/tb0                9.47279e-09
+xbase_b.cla1/pg/gb0                        1.8
+vmode#branch                                 0
+vcin#branch                                  0
+vb7#branch                                   0
+vb6#branch                                   0
+vb5#branch                                   0
+vb4#branch                                   0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va7#branch                                   0
+va6#branch                                   0
+va5#branch                                   0
+va4#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vdd#branch                        -3.35392e-09
+
+ Reference value :  1.22560e-10 Reference value :  4.24560e-10 Reference value :  7.44560e-10 Reference value :  1.08256e-09 Reference value :  1.40856e-09 Reference value :  1.74456e-09 Reference value :  2.04500e-09 Reference value :  2.28100e-09 Reference value :  2.53100e-09 Reference value :  2.75300e-09 Reference value :  3.08100e-09 Reference value :  3.42300e-09 Reference value :  3.77300e-09 Reference value :  4.07500e-09 Reference value :  4.29500e-09 Reference value :  4.52500e-09 Reference value :  4.78300e-09 Reference value :  5.11300e-09 Reference value :  5.43500e-09 Reference value :  5.75100e-09 Reference value :  6.01100e-09 Reference value :  6.23500e-09 Reference value :  6.48900e-09 Reference value :  6.81900e-09 Reference value :  7.13900e-09 Reference value :  7.45900e-09 Reference value :  7.78100e-09 Reference value :  8.07500e-09 Reference value :  8.29900e-09 Reference value :  8.53900e-09 Reference value :  8.78500e-09 Reference value :  9.08500e-09 Reference value :  9.42700e-09 Reference value :  9.75900e-09 Reference value :  1.00510e-08 Reference value :  1.02810e-08 Reference value :  1.05750e-08 Reference value :  1.09050e-08 Reference value :  1.12350e-08 Reference value :  1.15730e-08 Reference value :  1.19090e-08 Reference value :  1.21490e-08 Reference value :  1.23630e-08 Reference value :  1.25910e-08 Reference value :  1.29050e-08 Reference value :  1.32210e-08 Reference value :  1.35350e-08 Reference value :  1.38710e-08 Reference value :  1.41490e-08 Reference value :  1.43810e-08 Reference value :  1.46710e-08 Reference value :  1.50110e-08 Reference value :  1.53430e-08 Reference value :  1.56690e-08 Reference value :  1.60014e-08 Reference value :  1.62290e-08 Reference value :  1.64650e-08 Reference value :  1.67030e-08 Reference value :  1.70090e-08 Reference value :  1.73550e-08 Reference value :  1.76370e-08 Reference value :  1.79985e-08 Reference value :  1.82150e-08 Reference value :  1.84910e-08 Reference value :  1.88010e-08 Reference value :  1.91350e-08 Reference value :  1.94790e-08 Reference value :  1.98230e-08 Reference value :  2.01010e-08 Reference value :  2.03350e-08 Reference value :  2.05810e-08 Reference value :  2.08250e-08 Reference value :  2.11490e-08 Reference value :  2.14850e-08 Reference value :  2.18410e-08 Reference value :  2.21190e-08 Reference value :  2.23570e-08 Reference value :  2.25990e-08 Reference value :  2.29010e-08 Reference value :  2.32430e-08 Reference value :  2.35830e-08 Reference value :  2.39210e-08 Reference value :  2.41690e-08 Reference value :  2.44090e-08 Reference value :  2.46530e-08 Reference value :  2.48570e-08 Reference value :  2.50930e-08 Reference value :  2.53230e-08 Reference value :  2.56410e-08 Reference value :  2.59770e-08 Reference value :  2.61870e-08 Reference value :  2.64170e-08 Reference value :  2.66670e-08 Reference value :  2.69130e-08 Reference value :  2.71530e-08 Reference value :  2.74210e-08 Reference value :  2.77570e-08 Reference value :  2.80550e-08 Reference value :  2.83010e-08 Reference value :  2.85370e-08 Reference value :  2.87730e-08 Reference value :  2.91090e-08 Reference value :  2.94610e-08 Reference value :  2.97990e-08 Reference value :  3.00910e-08 Reference value :  3.03110e-08 Reference value :  3.05470e-08 Reference value :  3.08130e-08 Reference value :  3.11290e-08 Reference value :  3.14610e-08 Reference value :  3.17850e-08 Reference value :  3.20750e-08 Reference value :  3.23130e-08 Reference value :  3.25490e-08 Reference value :  3.28510e-08 Reference value :  3.31890e-08 Reference value :  3.35170e-08 Reference value :  3.38690e-08 Reference value :  3.41250e-08 Reference value :  3.43630e-08 Reference value :  3.46050e-08 Reference value :  3.48590e-08 Reference value :  3.52110e-08 Reference value :  3.55210e-08 Reference value :  3.58650e-08 Reference value :  3.61370e-08 Reference value :  3.63670e-08 Reference value :  3.66010e-08 Reference value :  3.68610e-08 Reference value :  3.71870e-08 Reference value :  3.75310e-08 Reference value :  3.78690e-08 Reference value :  3.81250e-08 Reference value :  3.83610e-08 Reference value :  3.85950e-08 Reference value :  3.88490e-08 Reference value :  3.91970e-08 Reference value :  3.95310e-08 Reference value :  3.98710e-08
+No. of Data Rows : 20122
+v0_s0               =  3.67695e-08
+v0_s1               =  3.77407e-08
+v0_s2               =  3.67696e-08
+v0_s3               =  3.67696e-08
+v0_s4               =  3.67695e-08
+v0_s5               =  3.77407e-08
+v0_s6               =  3.67696e-08
+v0_s7               =  3.67696e-08
+v0_cout             =  1.80000e+00
+w0_s0               =  3.67695e-08
+w0_s1               =  3.77407e-08
+w0_s2               =  3.67696e-08
+w0_s3               =  3.67696e-08
+w0_s4               =  3.67696e-08
+w0_s5               =  3.97315e-08
+w0_s6               =  3.67696e-08
+w0_s7               =  4.07831e-08
+w0_cout             =  1.80000e+00
+v1_s0               =  3.66616e-08
+v1_s1               =  -7.12259e-08
+v1_s2               =  3.61412e-08
+v1_s3               =  2.93327e-08
+v1_s4               =  1.80000e+00
+v1_s5               =  1.79964e+00
+v1_s6               =  1.80000e+00
+v1_s7               =  1.80000e+00
+v1_cout             =  1.71651e-06
+v2_s0               =  8.99051e-05
+v2_s1               =  2.31483e-04
+v2_s2               =  6.13777e-08
+v2_s3               =  8.66651e-08
+v2_s4               =  1.79984e+00
+v2_s5               =  1.91058e-06
+v2_s6               =  1.75458e-04
+v2_s7               =  3.26295e-04
+v2_cout             =  8.85623e-04
+w2_s0               =  8.99051e-05
+w2_s1               =  2.54133e-04
+w2_s2               =  9.69933e-08
+w2_s3               =  1.50290e-07
+w2_s4               =  1.79427e+00
+w2_s5               =  1.49379e-06
+w2_s6               =  1.76647e-04
+w2_s7               =  1.45520e-04
+w2_cout             =  2.16753e-05
+v3_s0               =  2.96500e-05
+v3_s1               =  8.25096e-05
+v3_s2               =  3.70935e-08
+v3_s3               =  3.08717e-08
+v3_s4               =  1.11399e-04
+v3_s5               =  4.54027e-08
+v3_s6               =  6.33394e-05
+v3_s7               =  1.45988e-04
+v3_cout             =  3.30722e-04
+v4_s0               =  3.30213e-05
+v4_s1               =  6.58915e-08
+v4_s2               =  1.79848e-04
+v4_s3               =  2.78885e-04
+v4_s4               =  1.79993e+00
+v4_s5               =  2.34831e-07
+v4_s6               =  3.88252e-05
+v4_s7               =  2.04926e-04
+v4_cout             =  1.79917e+00
+w4_s0               =  3.30213e-05
+w4_s1               =  7.52611e-08
+w4_s2               =  1.79806e-04
+w4_s3               =  2.79116e-04
+w4_s4               =  1.79859e+00
+w4_s5               =  -1.25741e-07
+w4_s6               =  3.41298e-05
+w4_s7               =  1.40941e-04
+w4_cout             =  1.79889e+00
+v5_s0               =  2.41139e-05
+v5_s1               =  5.65220e-08
+v5_s2               =  7.07965e-05
+v5_s3               =  1.26853e-04
+v5_s4               =  4.99273e-05
+v5_s5               =  3.21692e-08
+v5_s6               =  2.79952e-05
+v5_s7               =  1.01307e-04
+v5_cout             =  1.79974e+00
+v6_s0               =  1.79979e+00
+v6_s1               =  1.80000e+00
+v6_s2               =  1.79980e+00
+v6_s3               =  1.79980e+00
+v6_s4               =  1.79995e+00
+v6_s5               =  1.80000e+00
+v6_s6               =  1.79980e+00
+v6_s7               =  1.79980e+00
+v6_cout             =  1.80000e+00
+w6_s0               =  1.79979e+00
+w6_s1               =  1.80000e+00
+w6_s2               =  1.79980e+00
+w6_s3               =  1.79980e+00
+w6_s4               =  1.79997e+00
+w6_s5               =  1.80000e+00
+w6_s6               =  1.79979e+00
+w6_s7               =  1.79979e+00
+w6_cout             =  1.80000e+00
+v7_s0               =  1.79992e+00
+v7_s1               =  1.80000e+00
+v7_s2               =  1.79993e+00
+v7_s3               =  1.79993e+00
+v7_s4               =  7.71091e-05
+v7_s5               =  1.80000e+00
+v7_s6               =  1.79994e+00
+v7_s7               =  1.79992e+00
+v7_cout             =  1.80000e+00
+v8_s0               =  1.38725e-04
+v8_s1               =  1.82702e-07
+v8_s2               =  1.84464e-04
+v8_s3               =  3.14474e-04
+v8_s4               =  5.63932e-05
+v8_s5               =  6.40422e-08
+v8_s6               =  1.80705e-04
+v8_s7               =  3.03748e-05
+v8_cout             =  1.01970e-04
+w8_s0               =  1.38725e-04
+w8_s1               =  2.24680e-07
+w8_s2               =  1.85569e-04
+w8_s3               =  3.18474e-04
+w8_s4               =  1.40260e-03
+w8_s5               =  2.36036e-07
+w8_s6               =  1.91995e-04
+w8_s7               =  2.87048e-05
+w8_cout             =  1.01886e-04
+v9_s0               =  1.79991e+00
+v9_s1               =  1.30679e-06
+v9_s2               =  7.26652e-05
+v9_s3               =  1.55230e-04
+v9_s4               =  3.12334e-05
+v9_s5               =  5.13752e-08
+v9_s6               =  6.25744e-05
+v9_s7               =  2.22586e-05
+v9_cout             =  6.87734e-05
+v10_s0              =  4.32197e-07
+v10_s1              =  1.80000e+00
+v10_s2              =  1.79981e+00
+v10_s3              =  2.51024e-08
+v10_s4              =  1.79982e+00
+v10_s5              =  2.49046e-06
+v10_s6              =  1.79949e+00
+v10_s7              =  1.79969e+00
+v10_cout            =  1.79988e+00
+w10_s0              =  4.32201e-07
+w10_s1              =  1.80000e+00
+w10_s2              =  1.79981e+00
+w10_s3              =  1.47635e-07
+w10_s4              =  1.79606e+00
+w10_s5              =  7.06475e-06
+w10_s6              =  1.79947e+00
+w10_s7              =  1.79970e+00
+w10_cout            =  1.79987e+00
+v11_s0              =  1.80000e+00
+v11_s1              =  -2.52689e-07
+v11_s2              =  1.70762e-06
+v11_s3              =  1.99634e-06
+v11_s4              =  1.79992e+00
+v11_s5              =  1.23282e-04
+v11_s6              =  1.79993e+00
+v11_s7              =  1.67926e-08
+v11_cout            =  1.80000e+00
+w11_s0              =  1.80000e+00
+w11_s1              =  -2.87871e-07
+w11_s2              =  1.70731e-06
+w11_s3              =  1.95008e-06
+w11_s4              =  1.79887e+00
+w11_s5              =  1.28446e-04
+w11_s6              =  1.79994e+00
+w11_s7              =  1.75140e-08
+w11_cout            =  1.80000e+00
+v12_s0              =  1.80000e+00
+v12_s1              =  1.79976e+00
+v12_s2              =  1.80000e+00
+v12_s3              =  1.80000e+00
+v12_s4              =  1.80000e+00
+v12_s5              =  1.79930e+00
+v12_s6              =  1.80000e+00
+v12_s7              =  5.27183e-04
+v12_cout            =  1.79499e+00
+w12_s0              =  1.80000e+00
+w12_s1              =  1.79948e+00
+w12_s2              =  1.80000e+00
+w12_s3              =  1.80000e+00
+w12_s4              =  1.79929e+00
+w12_s5              =  1.79809e+00
+w12_s6              =  1.79999e+00
+w12_s7              =  6.96014e-04
+w12_cout            =  1.79376e+00
+v13_s0              =  5.40315e-07
+v13_s1              =  1.39327e-04
+v13_s2              =  1.57713e-07
+v13_s3              =  9.32938e-07
+v13_s4              =  4.08698e-07
+v13_s5              =  1.80000e+00
+v13_s6              =  1.80000e+00
+v13_s7              =  1.79999e+00
+v13_cout            =  5.93448e-04
+w13_s0              =  5.40320e-07
+w13_s1              =  5.43245e-04
+w13_s2              =  5.64778e-07
+w13_s3              =  9.46921e-07
+w13_s4              =  1.34973e-03
+w13_s5              =  1.79996e+00
+w13_s6              =  1.79999e+00
+w13_s7              =  1.79999e+00
+w13_cout            =  8.52614e-04
+v14_s0              =  1.80000e+00
+v14_s1              =  1.79980e+00
+v14_s2              =  1.80000e+00
+v14_s3              =  1.82225e-04
+v14_s4              =  1.58649e-04
+v14_s5              =  1.79981e+00
+v14_s6              =  2.00730e-04
+v14_s7              =  1.51737e-04
+v14_cout            =  9.19552e-07
+w14_s0              =  1.80000e+00
+w14_s1              =  1.79979e+00
+w14_s2              =  1.80000e+00
+w14_s3              =  1.82459e-04
+w14_s4              =  4.57593e-04
+w14_s5              =  1.79981e+00
+w14_s6              =  2.16428e-04
+w14_s7              =  1.58166e-04
+w14_cout            =  1.27877e-06
+v15_s0              =  9.02010e-05
+v15_s1              =  2.36969e-04
+v15_s2              =  1.79965e+00
+v15_s3              =  1.79999e+00
+v15_s4              =  1.80000e+00
+v15_s5              =  4.87331e-07
+v15_s6              =  1.79954e+00
+v15_s7              =  1.79967e+00
+v15_cou
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+t            =  1.57788e-03
+v16_s0              =  3.03360e-05
+v16_s1              =  9.69973e-05
+v16_s2              =  3.23795e-07
+v16_s3              =  1.79971e+00
+v16_s4              =  1.32832e-04
+v16_s5              =  7.85380e-08
+v16_s6              =  1.52107e-07
+v16_s7              =  1.79980e+00
+v16_cout            =  1.79986e+00
+w16_s0              =  3.03360e-05
+w16_s1              =  9.52605e-05
+w16_s2              =  3.05769e-07
+w16_s3              =  1.79971e+00
+w16_s4              =  2.67790e-03
+w16_s5              =  3.35467e-07
+w16_s6              =  1.45807e-07
+w16_s7              =  1.79980e+00
+w16_cout            =  1.79986e+00
+v17_s0              =  1.80000e+00
+v17_s1              =  4.00946e-08
+v17_s2              =  1.79936e+00
+v17_s3              =  9.36474e-07
+v17_s4              =  1.79972e+00
+v17_s5              =  1.31969e-04
+v17_s6              =  2.98532e-08
+v17_s7              =  1.79995e+00
+v17_cout            =  1.80000e+00
+w17_s0              =  1.80000e+00
+w17_s1              =  -1.38714e-06
+w17_s2              =  1.79936e+00
+w17_s3              =  1.03173e-06
+w17_s4              =  1.79452e+00
+w17_s5              =  1.66725e-04
+w17_s6              =  9.44840e-08
+w17_s7              =  1.79994e+00
+w17_cout            =  1.80000e+00
+v18_s0              =  1.79984e+00
+v18_s1              =  1.93749e-06
+v18_s2              =  1.97714e-07
+v18_s3              =  1.79963e+00
+v18_s4              =  1.79988e+00
+v18_s5              =  1.79942e+00
+v18_s6              =  1.80000e+00
+v18_s7              =  2.20920e-04
+v18_cout            =  1.79814e+00
+w18_s0              =  1.79984e+00
+w18_s1              =  1.96090e-06
+w18_s2              =  1.92337e-07
+w18_s3              =  1.79964e+00
+w18_s4              =  1.79993e+00
+w18_s5              =  1.79951e+00
+w18_s6              =  1.80000e+00
+w18_s7              =  2.35111e-04
+w18_cout            =  1.79804e+00
+v19_s0              =  1.80000e+00
+v19_s1              =  1.79977e+00
+v19_s2              =  1.90484e-04
+v19_s3              =  1.53069e-04
+v19_s4              =  1.08269e-04
+v19_s5              =  1.79991e+00
+v19_s6              =  1.90341e-04
+v19_s7              =  5.94300e-05
+v19_cout            =  1.79979e+00
+20 vectors (SIMD adder: both modes; baseline: mode-0 vectors), wrong output bits:
+nerr = 0.000000e+00
+
+The file "../plots/ngspice_svg/p2-functional-post.svg" has the Scalable Vector Graphics format.
+Note: Simulation executed from .control section 

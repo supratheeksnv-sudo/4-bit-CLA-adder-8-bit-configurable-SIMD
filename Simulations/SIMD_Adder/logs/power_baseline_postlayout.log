@@ -1,0 +1,201 @@
+Warning: can't find the initialization file spinit.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * supratheek-2025102064 : part ii power: baseline 8-bit cla, 10 cycles of random inputs at t = 1108.7 ps (0.902 ghz), post-layout
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a0                                           0
+a1                                         1.8
+a2                                           0
+a3                                           0
+a4                                           0
+a5                                           0
+a6                                           0
+a7                                         1.8
+b0                                         1.8
+b1                                         1.8
+b2                                         1.8
+b3                                           0
+b4                                         1.8
+b5                                         1.8
+b6                                           0
+b7                                         1.8
+cin                                          0
+s0                                         1.8
+xbase.cla0/pb0                     1.88414e-08
+xbase.cla0/p0                              1.8
+s1                                 3.67696e-08
+xbase.cla0/p1                      1.97042e-08
+xbase.cla0/c1b                             1.8
+xbase.cla0/pb1                             1.8
+s2                                 3.67696e-08
+xbase.cla0/pb2                     1.88414e-08
+xbase.cla0/c2                              1.8
+xbase.cla0/p2                              1.8
+s3                                         1.8
+xbase.cla0/pb3                             1.8
+xbase.cla0/c3                              1.8
+xbase.cla0/p3                      1.61154e-08
+xbase.cla0/l_s1/y                          1.8
+xbase.cla0/l_s0/y                  6.63281e-09
+xbase.cla0/l_s2/y                          1.8
+xbase.cla0/l_s3/y                  6.63282e-09
+xbase.cla0/l_cout/y                        1.8
+xbase.cout0                        8.87803e-08
+xbase.cla0/tb1                     1.45816e-09
+xbase.cla0/tb2                     9.38833e-09
+xbase.cla0/gb1                       1.702e-08
+xbase.cla0/gb2                             1.8
+xbase.cla0/gb3                             1.8
+xbase.cla0/tb3                             1.8
+xbase.cla0/pg/tb0                  9.38833e-09
+xbase.cla0/pg/gb0                          1.8
+s4                                         1.8
+xbase.cla1/pb0                     2.62902e-08
+xbase.cla1/p0                              1.8
+s5                                         1.8
+xbase.cla1/p1                              1.8
+xbase.cla1/c1b                             1.8
+xbase.cla1/pb1                     2.62902e-08
+s6                                 5.14023e-08
+xbase.cla1/pb2                             1.8
+xbase.cla1/c2                      3.87724e-08
+xbase.cla1/p2                      1.41663e-08
+s7                                 3.62965e-08
+xbase.cla1/pb3                             1.8
+xbase.cla1/c3                      2.36666e-08
+xbase.cla1/p3                      1.72891e-08
+xbase.cla1/l_s1/y                  7.78693e-09
+xbase.cla1/l_s0/y                  7.78692e-09
+xbase.cla1/l_s2/y                          1.8
+xbase.cla1/l_s3/y                          1.8
+xbase.cla1/l_cout/y                7.78693e-09
+cout                                       1.8
+xbase.cla1/tb1                     9.56111e-09
+xbase.cla1/tb2                             1.8
+xbase.cla1/gb1                             1.8
+xbase.cla1/gb2                             1.8
+xbase.cla1/gb3                     2.03393e-08
+xbase.cla1/tb3                     1.50789e-09
+xbase.cla1/pg/tb0                  9.56111e-09
+xbase.cla1/pg/gb0                          1.8
+vcin#branch                        1.38772e-11
+vb7#branch                                   0
+vb6#branch                                   0
+vb5#branch                                   0
+vb4#branch                                   0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va7#branch                                   0
+va6#branch                                   0
+va5#branch                                   0
+va4#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vdd#branch                        -1.20891e-09
+
+ Reference value :  2.90280e-10 Reference value :  7.12280e-10 Reference value :  1.13120e-09 Reference value :  1.41520e-09 Reference value :  1.70620e-09 Reference value :  2.05620e-09 Reference value :  2.40090e-09 Reference value :  2.69790e-09 Reference value :  3.02190e-09 Reference value :  3.40260e-09 Reference value :  3.69560e-09 Reference value :  3.98160e-09 Reference value :  4.40960e-09 Reference value :  4.70530e-09 Reference value :  5.00930e-09 Reference value :  5.31430e-09 Reference value :  5.67800e-09 Reference value :  5.97700e-09 Reference value :  6.28800e-09 Reference value :  6.58600e-09 Reference value :  6.89170e-09 Reference value :  7.15370e-09 Reference value :  7.43970e-09 Reference value :  7.78240e-09 Reference value :  8.08540e-09 Reference value :  8.36540e-09 Reference value :  8.67240e-09 Reference value :  9.00610e-09 Reference value :  9.31210e-09 Reference value :  9.65310e-09 Reference value :  1.00265e-08 Reference value :  1.03175e-08 Reference value :  1.06335e-08 Reference value :  1.10135e-08 Reference value :  1.13185e-08 Reference value :  1.16095e-08 Reference value :  1.19775e-08
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+
+No. of Data Rows : 12267
+iavg                =  -7.01882e-04 from=  1.10870e-09 to=  1.21957e-08
+pavg_mw = 1.263388e+00
+e_cycle_pj = 1.400718e+00
+
+The file "../plots/ngspice_svg/p2-power-base-post.svg" has the Scalable Vector Graphics format.
+Note: Simulation executed from .control section 

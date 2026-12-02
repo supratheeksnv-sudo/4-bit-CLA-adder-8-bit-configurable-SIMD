@@ -1,0 +1,207 @@
+Warning: can't find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * supratheek-2025102064 : 4-bit cla functional test (schematic), each vector held 1 ns
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a0_s                                       1.8
+a0_m                               5.60727e-09
+a0                                         1.8
+b0_s                                         0
+b0_m                                       1.8
+b0                                 5.26858e-09
+a1_s                                       1.8
+a1_m                               5.60727e-09
+a1                                         1.8
+b1_s                                         0
+b1_m                                       1.8
+b1                                 5.26858e-09
+a2_s                                       1.8
+a2_m                               5.60727e-09
+a2                                         1.8
+b2_s                                         0
+b2_m                                       1.8
+b2                                 5.26858e-09
+a3_s                                       1.8
+a3_m                               5.60727e-09
+a3                                         1.8
+b3_s                                         0
+b3_m                                       1.8
+b3                                 5.26858e-09
+ci_s                                         0
+ci_m                                       1.8
+c0                                 9.78976e-09
+xcla.gb0                                   1.8
+xcla.xgb0.x1                       1.18125e-08
+xcla.xtb0.x1                          0.431265
+xcla.tb0                           8.10455e-09
+xcla.p0                                    1.8
+xcla.xp0.x1                            1.41806
+xcla.xp0.x2                                1.8
+xcla.pb0                           1.45548e-08
+xcla.xpb0.x1                               1.8
+xcla.xpb0.x2                       7.27739e-09
+xcla.gb1                                   1.8
+xcla.xgb1.x1                       1.18125e-08
+xcla.xtb1.x1                          0.431265
+xcla.tb1                           8.10455e-09
+xcla.p1                                    1.8
+xcla.xp1.x1                            1.41806
+xcla.xp1.x2                                1.8
+xcla.pb1                           1.45548e-08
+xcla.xpb1.x1                               1.8
+xcla.xpb1.x2                       7.27739e-09
+xcla.gb2                                   1.8
+xcla.xgb2.x1                       1.18125e-08
+xcla.xtb2.x1                          0.431265
+xcla.tb2                           8.10455e-09
+xcla.p2                                    1.8
+xcla.xp2.x1                            1.41806
+xcla.xp2.x2                                1.8
+xcla.pb2                           1.45548e-08
+xcla.xpb2.x1                               1.8
+xcla.xpb2.x2                       7.27739e-09
+xcla.gb3                                   1.8
+xcla.xgb3.x1                       1.18125e-08
+xcla.xtb3.x1                          0.431265
+xcla.tb3                           8.10455e-09
+xcla.p3                                    1.8
+xcla.xp3.x1                            1.41806
+xcla.xp3.x2                                1.8
+xcla.pb3                           2.36448e-08
+xcla.xpb3.x1                               1.8
+xcla.xpb3.x2                       1.18224e-08
+xcla.c1b                                   1.8
+xcla.xc1_0.xa                          1.41591
+xcla.xc1_0.xb                      6.66767e-09
+xcla.xc1_0.ya                              1.8
+xcla.xc1_0.yb                              1.8
+xcla.xc1_1.xa                          1.41591
+xcla.xc1_1.xb                      6.66767e-09
+xcla.xc1_1.ya                              1.8
+xcla.xc1_1.yb                              1.8
+xcla.c2                            3.97133e-08
+xcla.xc2.x1                                1.8
+xcla.xc2.x2                        1.98567e-08
+xcla.c3                             6.9682e-08
+xcla.xc3_0.x1                      2.32273e-08
+xcla.xc3_0.x2                      4.64546e-08
+xcla.xc3_0.x4                              1.8
+xcla.xc3_0.x5                              1.8
+xcla.xc3_1.x1                      2.32273e-08
+xcla.xc3_1.x2                      4.64546e-08
+xcla.xc3_1.x4                              1.8
+xcla.xc3_1.x5                              1.8
+cout                               1.00706e-07
+xcla.xc4.na                        2.51764e-08
+xcla.xc4.nb                        5.03529e-08
+xcla.xc4.nc                        7.55293e-08
+xcla.xc4.pa                                1.8
+xcla.xc4.pb                                1.8
+xcla.xc4.pc                                1.8
+s0                                         1.8
+xcla.xs0.xp                                1.8
+xcla.xs0.xn                        9.11628e-09
+s1                                         1.8
+xcla.xs1.xp                            1.80003
+xcla.xs1.xn                             1.4158
+s2                                         1.8
+xcla.xs2.xp                                1.8
+xcla.xs2.xn                        9.11629e-09
+s3                                         1.8
+xcla.xs3.xp                                1.8
+xcla.xs3.xn                        8.06593e-09
+s0_l                               7.11606e-09
+s1_l                               7.11607e-09
+s2_l                               7.11606e-09
+s3_l                               7.11606e-09
+cout_l                                     1.8
+vci#branch                                   0
+vb3#branch                                   0
+va3#branch                                   0
+vb2#branch                                   0
+va2#branch                                   0
+vb1#branch                                   0
+va1#branch                                   0
+vb0#branch                                   0
+va0#branch                                   0
+vdd#branch                        -1.07591e-09
+
+ Reference value :  6.73280e-10 Reference value :  1.29150e-09 Reference value :  1.87150e-09 Reference value :  2.37250e-09 Reference value :  2.86750e-09 Reference value :  3.35850e-09 Reference value :  4.06150e-09 Reference value :  4.58250e-09 Reference value :  5.19450e-09 Reference value :  5.83650e-09 Reference value :  6.43350e-09 Reference value :  7.04050e-09 Reference value :  7.55750e-09 Reference value :  8.16450e-09 Reference value :  8.75750e-09 Reference value :  9.21950e-09 Reference value :  9.81650e-09
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+
+No. of Data Rows : 10062
+cout_0              =  1.00706e-07
+s3_0                =  1.80000e+00
+s2_0                =  1.80000e+00
+s1_0                =  1.80000e+00
+s0_0                =  1.80000e+00
+cout_1              =  1.78034e+00
+s3_1                =  7.55634e-05
+s2_1                =  5.51330e-06
+s1_1                =  8.65429e-04
+s0_1                =  1.13679e-06
+cout_2              =  1.79990e+00
+s3_2                =  6.64931e-07
+s2_2                =  3.09364e-07
+s1_2                =  6.68902e-04
+s0_2                =  3.46246e-04
+cout_3              =  1.79997e+00
+s3_3                =  1.09828e-06
+s2_3                =  5.40049e-09
+s1_3                =  3.40839e-04
+s0_3                =  -9.33484e-08
+cout_4              =  1.79920e+00
+s3_4                =  1.79885e+00
+s2_4                =  1.79913e+00
+s1_4                =  1.80000e+00
+s0_4                =  1.79937e+00
+cout_5              =  2.53195e-03
+s3_5                =  1.47127e-03
+s2_5                =  6.31921e-04
+s1_5                =  2.14916e-06
+s0_5                =  3.18681e-04
+cout_6              =  1.78954e+00
+s3_6                =  6.11402e-04
+s2_6                =  1.56545e-04
+s1_6                =  -3.44415e-06
+s0_6                =  1.05836e-04
+cout_7              =  1.79536e+00
+s3_7                =  1.18543e-04
+s2_7                =  7.47395e-06
+s1_7                =  1.37217e-03
+s0_7                =  2.43156e-04
+cout_8              =  4.42849e-03
+s3_8                =  1.79796e+00
+s2_8                =  8.62266e-07
+s1_8                =  1.79999e+00
+s0_8                =  -4.87614e-09
+cout_9              =  1.79628e+00
+s3_9                =  3.88422e-05
+s2_9                =  7.97667e-04
+s1_9                =  1.79929e+00
+s0_9                =  1.80000e+00
+10 vectors checked (expected sums computed from A+B+C0), wrong output bits = 0
+nerr = 0.000000e+00
+
+The file "../plots/ngspice_svg/q3-cla4-inputs.svg" has the Scalable Vector Graphics format.
+
+The file "../plots/ngspice_svg/q3-cla4-outputs.svg" has the Scalable Vector Graphics format.
+Note: Simulation executed from .control section 
