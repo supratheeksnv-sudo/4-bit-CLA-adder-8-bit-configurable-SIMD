@@ -1,6 +1,5 @@
 
 `timescale 1ns/1ps
-// simulate: Verilog/Scripts/run_sim.sh (Icarus Verilog, WSL)
 module cla4_system (
     input        clk,
     input  [3:0] A, B,

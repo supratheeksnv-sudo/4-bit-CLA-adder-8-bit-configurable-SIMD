@@ -1,5 +1,4 @@
 `timescale 1ns/1ps
-// simulate: Verilog/Scripts/run_sim.sh (Icarus Verilog, WSL)
 
 module simd8_system (
     input        clk,

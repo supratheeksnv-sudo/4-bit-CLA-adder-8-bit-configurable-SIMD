@@ -1,4 +1,3 @@
-// simulate: Verilog/Scripts/run_sim.sh (Icarus Verilog, WSL)
 `timescale 1ns/1ps
 
 module dff #(parameter W = 1) (

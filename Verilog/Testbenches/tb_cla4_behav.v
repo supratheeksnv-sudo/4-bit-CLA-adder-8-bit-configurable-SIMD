@@ -7,7 +7,7 @@
 //           (a) the arithmetic reference  {cout, s} = A + B + cin
 //           (b) the gate-level model cla4_gate (= the transistor design)     -> equivalence check
 //           (c) the group signals: PG = (A ^ B == 1111), GG = carry out of A + B with cin = 0
-// Lines starting with "VEC" are read by Verilog/Scripts/make_waveforms.py to annotate the waveform.
+// Lines starting with "VEC" give the time and description of each directed vector.
 
 module tb_cla4_behav;
     reg  [3:0] A = 0, B = 0;

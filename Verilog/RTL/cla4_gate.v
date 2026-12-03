@@ -1,6 +1,5 @@
 
 `timescale 1ns/1ps
-// simulate: Verilog/Scripts/run_sim.sh (Icarus Verilog, WSL)
 
 module cla4_gate (
     input  [3:0] a, b,

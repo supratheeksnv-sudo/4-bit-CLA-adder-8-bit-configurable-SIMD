@@ -18,7 +18,7 @@ after layout in NGSPICE, written in Verilog, and run on the RealDigital Boolean 
 | `Simulations/` | NGSPICE decks, each with its output in `logs/`: `Gates`, `Flip_Flop`, `CLA_Adder`, `Full_Circuit`, `SIMD_Adder` |
 | `Plots/` | every NGSPICE plot (PNG, and SVG written by the decks), same sub-folders as `Simulations/` |
 | `Layouts/` | MAGIC layouts: `Cells`, `Blocks`, `Adder`, `Full_Circuit`, `SIMD_Adder`, plus `Screenshots`, `Stick_Diagrams`, `Floorplans` |
-| `Verilog/` | `RTL` (behavioural + gate-level), `Testbenches`, `Simulation_Logs`, `Waveforms`, `Scripts` |
+| `Verilog/` | `RTL` (behavioural + gate-level), `Testbenches`, `Simulation_Logs`, `Waveforms` |
 | `FPGA/` | `Board_Code`, `Constraints`, `Vivado_Projects`, `Bitstreams`, `Hardware_Photos`, `Vivado_Schematics` |
 
 ## Circuit & Architecture Highlights
@@ -98,12 +98,14 @@ magic cla4_full_circuit
 
 **Verilog** (Icarus Verilog):
 ```bash
-bash Verilog/Scripts/run_sim.sh            # all testbenches (add --fpga to also check the board top modules)
-python Verilog/Scripts/make_waveforms.py   # waveform figures
+cd Verilog
+iverilog -g2005 -o cla4.vvp RTL/cla4_behav.v RTL/cla4_gate.v Testbenches/tb_cla4_behav.v
+vvp cla4.vvp                               # prints the checks and "ALL TESTS PASSED"
 ```
+The output of every testbench is saved in `Verilog/Simulation_Logs/` and the waveforms in `Verilog/Waveforms/`.
 
-**Vivado 2019.2** — open `FPGA/Vivado_Projects/cla4_fpga/cla4_fpga.xpr` or `simd8_fpga/simd8_fpga.xpr`, or
-rebuild both with `FPGA/Vivado_Projects/build_all.bat`. Program the board with a `.bit` from `FPGA/Bitstreams`.
+**Vivado 2019.2** — open `FPGA/Vivado_Projects/cla4_fpga/cla4_fpga.xpr` or `simd8_fpga/simd8_fpga.xpr`.
+Program the board with a `.bit` from `FPGA/Bitstreams`.
 
 | Board | 4-bit CLA | SIMD 8-bit adder |
 |---|---|---|

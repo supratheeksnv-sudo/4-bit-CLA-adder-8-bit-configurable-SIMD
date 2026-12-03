@@ -8,7 +8,7 @@
 //           (a) the reference model   mode 0: {cout, s} = A + B + cin
 //                                     mode 1: {c4, s[3:0]} = A[3:0]+B[3:0]+cin, {cout, s[7:4]} = A[7:4]+B[7:4]
 //           (b) the gate-level model simd8_gate (= the transistor design)   -> equivalence check
-// Lines starting with "VEC" are read by Verilog/Scripts/make_waveforms.py to annotate the waveforms.
+// Lines starting with "VEC" give the time and description of each directed vector.
 
 module tb_simd8_behav;
     reg  [7:0] A = 0, B = 0;
